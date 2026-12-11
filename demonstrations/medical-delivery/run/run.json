@@ -1,0 +1,8678 @@
+{
+  "version": "1.0.0",
+  "source": "synthetic",
+  "scenario": "mixed",
+  "config": {
+    "fps": 4,
+    "seconds": 60,
+    "camera_timeout_s": 1.0,
+    "telemetry_timeout_s": 2.0,
+    "login_window_s": 5.0,
+    "failed_login_limit": 3,
+    "seed": 42
+  },
+  "stats": {
+    "evaluated_ticks": 241,
+    "observed_frames": 213,
+    "telemetry_samples": 55,
+    "scheduled_telemetry": 61,
+    "train_samples": 80,
+    "baseline": {
+      "tp": 32,
+      "tn": 169,
+      "fp": 16,
+      "false_clear_ticks": 24,
+      "unknown_ticks": 0,
+      "precision": 0.66667,
+      "recall_all_blocked": 0.57143,
+      "f1_all_blocked": 0.61538,
+      "false_clear_rate": 0.42857,
+      "unknown_rate": 0.0,
+      "false_positive_rate_known_negatives": 0.08649
+    },
+    "model": {
+      "tp": 32,
+      "tn": 184,
+      "fp": 0,
+      "false_clear_ticks": 0,
+      "unknown_ticks": 25,
+      "precision": 1.0,
+      "recall_all_blocked": 0.57143,
+      "f1_all_blocked": 0.72727,
+      "false_clear_rate": 0.0,
+      "unknown_rate": 0.10373,
+      "false_positive_rate_known_negatives": 0.0
+    },
+    "navigation": {
+      "gps": {
+        "n": 45,
+        "scheduled": 61,
+        "availability": 0.7377,
+        "rmse_m": 3.8804,
+        "max_error_m": 6.9302
+      },
+      "navic": {
+        "n": 55,
+        "scheduled": 61,
+        "availability": 0.90164,
+        "rmse_m": 3.0721,
+        "max_error_m": 7.831
+      },
+      "fused": {
+        "n": 55,
+        "scheduled": 61,
+        "availability": 0.90164,
+        "rmse_m": 2.5157,
+        "max_error_m": 4.4684
+      },
+      "kf": {
+        "n": 55,
+        "scheduled": 61,
+        "availability": 0.90164,
+        "rmse_m": 2.1955,
+        "max_error_m": 4.3481
+      }
+    },
+    "vision_latency_ms_p50": 0.889,
+    "vision_latency_ms_p95": 1.63
+  },
+  "samples": [
+    {
+      "t": 0.0,
+      "frame": "frames/00000.png",
+      "frame_time": 0.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 0.0,
+        "gps": [
+          0.91415,
+          -3.11995
+        ],
+        "navic": [
+          1.87613,
+          2.35141
+        ],
+        "fused": [
+          1.48188,
+          0.10905
+        ],
+        "kf": [
+          1.48188,
+          0.10905
+        ],
+        "alt": -0.293,
+        "speed": 0.0,
+        "baro": -0.326,
+        "battery": 100.0,
+        "phase": "takeoff"
+      }
+    },
+    {
+      "t": 0.25,
+      "frame": "frames/00001.png",
+      "frame_time": 0.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 0.0,
+        "gps": [
+          0.91415,
+          -3.11995
+        ],
+        "navic": [
+          1.87613,
+          2.35141
+        ],
+        "fused": [
+          1.48188,
+          0.10905
+        ],
+        "kf": [
+          1.48188,
+          0.10905
+        ],
+        "alt": -0.293,
+        "speed": 0.0,
+        "baro": -0.326,
+        "battery": 100.0,
+        "phase": "takeoff"
+      }
+    },
+    {
+      "t": 0.5,
+      "frame": "frames/00002.png",
+      "frame_time": 0.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 0.0,
+        "gps": [
+          0.91415,
+          -3.11995
+        ],
+        "navic": [
+          1.87613,
+          2.35141
+        ],
+        "fused": [
+          1.48188,
+          0.10905
+        ],
+        "kf": [
+          1.48188,
+          0.10905
+        ],
+        "alt": -0.293,
+        "speed": 0.0,
+        "baro": -0.326,
+        "battery": 100.0,
+        "phase": "takeoff"
+      }
+    },
+    {
+      "t": 0.75,
+      "frame": "frames/00003.png",
+      "frame_time": 0.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 0.0,
+        "gps": [
+          0.91415,
+          -3.11995
+        ],
+        "navic": [
+          1.87613,
+          2.35141
+        ],
+        "fused": [
+          1.48188,
+          0.10905
+        ],
+        "kf": [
+          1.48188,
+          0.10905
+        ],
+        "alt": -0.293,
+        "speed": 0.0,
+        "baro": -0.326,
+        "battery": 100.0,
+        "phase": "takeoff"
+      }
+    },
+    {
+      "t": 1.0,
+      "frame": "frames/00004.png",
+      "frame_time": 1.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 1.0,
+        "gps": [
+          0.38352,
+          -0.94873
+        ],
+        "navic": [
+          -0.042,
+          -2.13261
+        ],
+        "fused": [
+          0.13239,
+          -1.64741
+        ],
+        "kf": [
+          0.17853,
+          -1.58736
+        ],
+        "alt": 3.465,
+        "speed": 0.0,
+        "baro": 3.528,
+        "battery": 99.76,
+        "phase": "takeoff"
+      }
+    },
+    {
+      "t": 1.25,
+      "frame": "frames/00005.png",
+      "frame_time": 1.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 1.0,
+        "gps": [
+          0.38352,
+          -0.94873
+        ],
+        "navic": [
+          -0.042,
+          -2.13261
+        ],
+        "fused": [
+          0.13239,
+          -1.64741
+        ],
+        "kf": [
+          0.17853,
+          -1.58736
+        ],
+        "alt": 3.465,
+        "speed": 0.0,
+        "baro": 3.528,
+        "battery": 99.76,
+        "phase": "takeoff"
+      }
+    },
+    {
+      "t": 1.5,
+      "frame": "frames/00006.png",
+      "frame_time": 1.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 1.0,
+        "gps": [
+          0.38352,
+          -0.94873
+        ],
+        "navic": [
+          -0.042,
+          -2.13261
+        ],
+        "fused": [
+          0.13239,
+          -1.64741
+        ],
+        "kf": [
+          0.17853,
+          -1.58736
+        ],
+        "alt": 3.465,
+        "speed": 0.0,
+        "baro": 3.528,
+        "battery": 99.76,
+        "phase": "takeoff"
+      }
+    },
+    {
+      "t": 1.75,
+      "frame": "frames/00007.png",
+      "frame_time": 1.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 1.0,
+        "gps": [
+          0.38352,
+          -0.94873
+        ],
+        "navic": [
+          -0.042,
+          -2.13261
+        ],
+        "fused": [
+          0.13239,
+          -1.64741
+        ],
+        "kf": [
+          0.17853,
+          -1.58736
+        ],
+        "alt": 3.465,
+        "speed": 0.0,
+        "baro": 3.528,
+        "battery": 99.76,
+        "phase": "takeoff"
+      }
+    },
+    {
+      "t": 2.0,
+      "frame": "frames/00008.png",
+      "frame_time": 2.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 2.0,
+        "gps": [
+          0.19809,
+          3.38172
+        ],
+        "navic": [
+          1.16877,
+          -2.14823
+        ],
+        "fused": [
+          0.77095,
+          0.11814
+        ],
+        "kf": [
+          0.46115,
+          -0.44107
+        ],
+        "alt": 6.722,
+        "speed": 0.0,
+        "baro": 6.427,
+        "battery": 99.52,
+        "phase": "takeoff"
+      }
+    },
+    {
+      "t": 2.25,
+      "frame": "frames/00009.png",
+      "frame_time": 2.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 2.0,
+        "gps": [
+          0.19809,
+          3.38172
+        ],
+        "navic": [
+          1.16877,
+          -2.14823
+        ],
+        "fused": [
+          0.77095,
+          0.11814
+        ],
+        "kf": [
+          0.46115,
+          -0.44107
+        ],
+        "alt": 6.722,
+        "speed": 0.0,
+        "baro": 6.427,
+        "battery": 99.52,
+        "phase": "takeoff"
+      }
+    },
+    {
+      "t": 2.5,
+      "frame": "frames/00010.png",
+      "frame_time": 2.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 2.0,
+        "gps": [
+          0.19809,
+          3.38172
+        ],
+        "navic": [
+          1.16877,
+          -2.14823
+        ],
+        "fused": [
+          0.77095,
+          0.11814
+        ],
+        "kf": [
+          0.46115,
+          -0.44107
+        ],
+        "alt": 6.722,
+        "speed": 0.0,
+        "baro": 6.427,
+        "battery": 99.52,
+        "phase": "takeoff"
+      }
+    },
+    {
+      "t": 2.75,
+      "frame": "frames/00011.png",
+      "frame_time": 2.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 2.0,
+        "gps": [
+          0.19809,
+          3.38172
+        ],
+        "navic": [
+          1.16877,
+          -2.14823
+        ],
+        "fused": [
+          0.77095,
+          0.11814
+        ],
+        "kf": [
+          0.46115,
+          -0.44107
+        ],
+        "alt": 6.722,
+        "speed": 0.0,
+        "baro": 6.427,
+        "battery": 99.52,
+        "phase": "takeoff"
+      }
+    },
+    {
+      "t": 3.0,
+      "frame": "frames/00012.png",
+      "frame_time": 3.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 3.0,
+        "gps": [
+          2.63535,
+          -0.14978
+        ],
+        "navic": [
+          -0.46216,
+          -1.70232
+        ],
+        "fused": [
+          0.80731,
+          -1.06603
+        ],
+        "kf": [
+          0.64943,
+          -0.86354
+        ],
+        "alt": 10.183,
+        "speed": 0.0,
+        "baro": 9.961,
+        "battery": 99.28,
+        "phase": "takeoff"
+      }
+    },
+    {
+      "t": 3.25,
+      "frame": "frames/00013.png",
+      "frame_time": 3.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 3.0,
+        "gps": [
+          2.63535,
+          -0.14978
+        ],
+        "navic": [
+          -0.46216,
+          -1.70232
+        ],
+        "fused": [
+          0.80731,
+          -1.06603
+        ],
+        "kf": [
+          0.64943,
+          -0.86354
+        ],
+        "alt": 10.183,
+        "speed": 0.0,
+        "baro": 9.961,
+        "battery": 99.28,
+        "phase": "takeoff"
+      }
+    },
+    {
+      "t": 3.5,
+      "frame": "frames/00014.png",
+      "frame_time": 3.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 3.0,
+        "gps": [
+          2.63535,
+          -0.14978
+        ],
+        "navic": [
+          -0.46216,
+          -1.70232
+        ],
+        "fused": [
+          0.80731,
+          -1.06603
+        ],
+        "kf": [
+          0.64943,
+          -0.86354
+        ],
+        "alt": 10.183,
+        "speed": 0.0,
+        "baro": 9.961,
+        "battery": 99.28,
+        "phase": "takeoff"
+      }
+    },
+    {
+      "t": 3.75,
+      "frame": "frames/00015.png",
+      "frame_time": 3.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 3.0,
+        "gps": [
+          2.63535,
+          -0.14978
+        ],
+        "navic": [
+          -0.46216,
+          -1.70232
+        ],
+        "fused": [
+          0.80731,
+          -1.06603
+        ],
+        "kf": [
+          0.64943,
+          -0.86354
+        ],
+        "alt": 10.183,
+        "speed": 0.0,
+        "baro": 9.961,
+        "battery": 99.28,
+        "phase": "takeoff"
+      }
+    },
+    {
+      "t": 4.0,
+      "frame": "frames/00016.png",
+      "frame_time": 4.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 4.0,
+        "gps": [
+          -1.28498,
+          -1.0564
+        ],
+        "navic": [
+          1.33077,
+          0.91361
+        ],
+        "fused": [
+          0.25874,
+          0.10623
+        ],
+        "kf": [
+          0.37171,
+          -0.22986
+        ],
+        "alt": 13.395,
+        "speed": 0.0,
+        "baro": 13.441,
+        "battery": 99.04,
+        "phase": "takeoff"
+      }
+    },
+    {
+      "t": 4.25,
+      "frame": "frames/00017.png",
+      "frame_time": 4.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 4.0,
+        "gps": [
+          -1.28498,
+          -1.0564
+        ],
+        "navic": [
+          1.33077,
+          0.91361
+        ],
+        "fused": [
+          0.25874,
+          0.10623
+        ],
+        "kf": [
+          0.37171,
+          -0.22986
+        ],
+        "alt": 13.395,
+        "speed": 0.0,
+        "baro": 13.441,
+        "battery": 99.04,
+        "phase": "takeoff"
+      }
+    },
+    {
+      "t": 4.5,
+      "frame": "frames/00018.png",
+      "frame_time": 4.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 4.0,
+        "gps": [
+          -1.28498,
+          -1.0564
+        ],
+        "navic": [
+          1.33077,
+          0.91361
+        ],
+        "fused": [
+          0.25874,
+          0.10623
+        ],
+        "kf": [
+          0.37171,
+          -0.22986
+        ],
+        "alt": 13.395,
+        "speed": 0.0,
+        "baro": 13.441,
+        "battery": 99.04,
+        "phase": "takeoff"
+      }
+    },
+    {
+      "t": 4.75,
+      "frame": "frames/00019.png",
+      "frame_time": 4.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 4.0,
+        "gps": [
+          -1.28498,
+          -1.0564
+        ],
+        "navic": [
+          1.33077,
+          0.91361
+        ],
+        "fused": [
+          0.25874,
+          0.10623
+        ],
+        "kf": [
+          0.37171,
+          -0.22986
+        ],
+        "alt": 13.395,
+        "speed": 0.0,
+        "baro": 13.441,
+        "battery": 99.04,
+        "phase": "takeoff"
+      }
+    },
+    {
+      "t": 5.0,
+      "frame": "frames/00020.png",
+      "frame_time": 5.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 5.0,
+        "gps": [
+          6.42494,
+          -1.21925
+        ],
+        "navic": [
+          -1.28061,
+          -2.03443
+        ],
+        "fused": [
+          1.8774,
+          -1.70034
+        ],
+        "kf": [
+          1.37433,
+          -1.1697
+        ],
+        "alt": 16.759,
+        "speed": 0.0,
+        "baro": 16.949,
+        "battery": 98.8,
+        "phase": "takeoff"
+      }
+    },
+    {
+      "t": 5.25,
+      "frame": "frames/00021.png",
+      "frame_time": 5.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 5.0,
+        "gps": [
+          6.42494,
+          -1.21925
+        ],
+        "navic": [
+          -1.28061,
+          -2.03443
+        ],
+        "fused": [
+          1.8774,
+          -1.70034
+        ],
+        "kf": [
+          1.37433,
+          -1.1697
+        ],
+        "alt": 16.759,
+        "speed": 0.0,
+        "baro": 16.949,
+        "battery": 98.8,
+        "phase": "takeoff"
+      }
+    },
+    {
+      "t": 5.5,
+      "frame": "frames/00022.png",
+      "frame_time": 5.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 5.0,
+        "gps": [
+          6.42494,
+          -1.21925
+        ],
+        "navic": [
+          -1.28061,
+          -2.03443
+        ],
+        "fused": [
+          1.8774,
+          -1.70034
+        ],
+        "kf": [
+          1.37433,
+          -1.1697
+        ],
+        "alt": 16.759,
+        "speed": 0.0,
+        "baro": 16.949,
+        "battery": 98.8,
+        "phase": "takeoff"
+      }
+    },
+    {
+      "t": 5.75,
+      "frame": "frames/00023.png",
+      "frame_time": 5.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 5.0,
+        "gps": [
+          6.42494,
+          -1.21925
+        ],
+        "navic": [
+          -1.28061,
+          -2.03443
+        ],
+        "fused": [
+          1.8774,
+          -1.70034
+        ],
+        "kf": [
+          1.37433,
+          -1.1697
+        ],
+        "alt": 16.759,
+        "speed": 0.0,
+        "baro": 16.949,
+        "battery": 98.8,
+        "phase": "takeoff"
+      }
+    },
+    {
+      "t": 6.0,
+      "frame": "frames/00024.png",
+      "frame_time": 6.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 6.0,
+        "gps": [
+          -0.34184,
+          -2.52047
+        ],
+        "navic": [
+          -2.0612,
+          1.62648
+        ],
+        "fused": [
+          -1.35654,
+          -0.07309
+        ],
+        "kf": [
+          -0.37633,
+          -0.53239
+        ],
+        "alt": 20.111,
+        "speed": 11.261,
+        "baro": 20.136,
+        "battery": 98.56,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 6.25,
+      "frame": "frames/00025.png",
+      "frame_time": 6.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 6.0,
+        "gps": [
+          -0.34184,
+          -2.52047
+        ],
+        "navic": [
+          -2.0612,
+          1.62648
+        ],
+        "fused": [
+          -1.35654,
+          -0.07309
+        ],
+        "kf": [
+          -0.37633,
+          -0.53239
+        ],
+        "alt": 20.111,
+        "speed": 11.261,
+        "baro": 20.136,
+        "battery": 98.56,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 6.5,
+      "frame": "frames/00026.png",
+      "frame_time": 6.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 6.0,
+        "gps": [
+          -0.34184,
+          -2.52047
+        ],
+        "navic": [
+          -2.0612,
+          1.62648
+        ],
+        "fused": [
+          -1.35654,
+          -0.07309
+        ],
+        "kf": [
+          -0.37633,
+          -0.53239
+        ],
+        "alt": 20.111,
+        "speed": 11.261,
+        "baro": 20.136,
+        "battery": 98.56,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 6.75,
+      "frame": "frames/00027.png",
+      "frame_time": 6.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 6.0,
+        "gps": [
+          -0.34184,
+          -2.52047
+        ],
+        "navic": [
+          -2.0612,
+          1.62648
+        ],
+        "fused": [
+          -1.35654,
+          -0.07309
+        ],
+        "kf": [
+          -0.37633,
+          -0.53239
+        ],
+        "alt": 20.111,
+        "speed": 11.261,
+        "baro": 20.136,
+        "battery": 98.56,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 7.0,
+      "frame": "frames/00028.png",
+      "frame_time": 7.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 7.0,
+        "gps": [
+          9.26473,
+          0.69648
+        ],
+        "navic": [
+          11.55298,
+          0.54672
+        ],
+        "fused": [
+          10.61517,
+          0.6081
+        ],
+        "kf": [
+          7.0507,
+          0.32175
+        ],
+        "alt": 20.131,
+        "speed": 11.261,
+        "baro": 20.056,
+        "battery": 98.32,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 7.25,
+      "frame": "frames/00029.png",
+      "frame_time": 7.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 7.0,
+        "gps": [
+          9.26473,
+          0.69648
+        ],
+        "navic": [
+          11.55298,
+          0.54672
+        ],
+        "fused": [
+          10.61517,
+          0.6081
+        ],
+        "kf": [
+          7.0507,
+          0.32175
+        ],
+        "alt": 20.131,
+        "speed": 11.261,
+        "baro": 20.056,
+        "battery": 98.32,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 7.5,
+      "frame": "frames/00030.png",
+      "frame_time": 7.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 7.0,
+        "gps": [
+          9.26473,
+          0.69648
+        ],
+        "navic": [
+          11.55298,
+          0.54672
+        ],
+        "fused": [
+          10.61517,
+          0.6081
+        ],
+        "kf": [
+          7.0507,
+          0.32175
+        ],
+        "alt": 20.131,
+        "speed": 11.261,
+        "baro": 20.056,
+        "battery": 98.32,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 7.75,
+      "frame": "frames/00031.png",
+      "frame_time": 7.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 7.0,
+        "gps": [
+          9.26473,
+          0.69648
+        ],
+        "navic": [
+          11.55298,
+          0.54672
+        ],
+        "fused": [
+          10.61517,
+          0.6081
+        ],
+        "kf": [
+          7.0507,
+          0.32175
+        ],
+        "alt": 20.131,
+        "speed": 11.261,
+        "baro": 20.056,
+        "battery": 98.32,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 8.0,
+      "frame": "frames/00032.png",
+      "frame_time": 8.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 8.0,
+        "gps": [
+          24.55926,
+          0.20274
+        ],
+        "navic": [
+          23.24532,
+          1.57822
+        ],
+        "fused": [
+          23.78382,
+          1.0145
+        ],
+        "kf": [
+          19.92657,
+          0.9795
+        ],
+        "alt": 19.781,
+        "speed": 11.261,
+        "baro": 19.92,
+        "battery": 98.08,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 8.25,
+      "frame": "frames/00033.png",
+      "frame_time": 8.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 8.0,
+        "gps": [
+          24.55926,
+          0.20274
+        ],
+        "navic": [
+          23.24532,
+          1.57822
+        ],
+        "fused": [
+          23.78382,
+          1.0145
+        ],
+        "kf": [
+          19.92657,
+          0.9795
+        ],
+        "alt": 19.781,
+        "speed": 11.261,
+        "baro": 19.92,
+        "battery": 98.08,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 8.5,
+      "frame": "frames/00034.png",
+      "frame_time": 8.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 8.0,
+        "gps": [
+          24.55926,
+          0.20274
+        ],
+        "navic": [
+          23.24532,
+          1.57822
+        ],
+        "fused": [
+          23.78382,
+          1.0145
+        ],
+        "kf": [
+          19.92657,
+          0.9795
+        ],
+        "alt": 19.781,
+        "speed": 11.261,
+        "baro": 19.92,
+        "battery": 98.08,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 8.75,
+      "frame": "frames/00035.png",
+      "frame_time": 8.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 8.0,
+        "gps": [
+          24.55926,
+          0.20274
+        ],
+        "navic": [
+          23.24532,
+          1.57822
+        ],
+        "fused": [
+          23.78382,
+          1.0145
+        ],
+        "kf": [
+          19.92657,
+          0.9795
+        ],
+        "alt": 19.781,
+        "speed": 11.261,
+        "baro": 19.92,
+        "battery": 98.08,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 9.0,
+      "frame": "frames/00036.png",
+      "frame_time": 9.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 9.0,
+        "gps": [
+          32.37267,
+          -1.91663
+        ],
+        "navic": [
+          33.09593,
+          3.73735
+        ],
+        "fused": [
+          32.79951,
+          1.42015
+        ],
+        "kf": [
+          31.67159,
+          1.47557
+        ],
+        "alt": 19.87,
+        "speed": 11.261,
+        "baro": 20.242,
+        "battery": 97.84,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 9.25,
+      "frame": "frames/00037.png",
+      "frame_time": 9.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 9.0,
+        "gps": [
+          32.37267,
+          -1.91663
+        ],
+        "navic": [
+          33.09593,
+          3.73735
+        ],
+        "fused": [
+          32.79951,
+          1.42015
+        ],
+        "kf": [
+          31.67159,
+          1.47557
+        ],
+        "alt": 19.87,
+        "speed": 11.261,
+        "baro": 20.242,
+        "battery": 97.84,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 9.5,
+      "frame": "frames/00038.png",
+      "frame_time": 9.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 9.0,
+        "gps": [
+          32.37267,
+          -1.91663
+        ],
+        "navic": [
+          33.09593,
+          3.73735
+        ],
+        "fused": [
+          32.79951,
+          1.42015
+        ],
+        "kf": [
+          31.67159,
+          1.47557
+        ],
+        "alt": 19.87,
+        "speed": 11.261,
+        "baro": 20.242,
+        "battery": 97.84,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 9.75,
+      "frame": "frames/00039.png",
+      "frame_time": 9.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 9.0,
+        "gps": [
+          32.37267,
+          -1.91663
+        ],
+        "navic": [
+          33.09593,
+          3.73735
+        ],
+        "fused": [
+          32.79951,
+          1.42015
+        ],
+        "kf": [
+          31.67159,
+          1.47557
+        ],
+        "alt": 19.87,
+        "speed": 11.261,
+        "baro": 20.242,
+        "battery": 97.84,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 10.0,
+      "frame": "frames/00040.png",
+      "frame_time": 10.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 10.0,
+        "gps": [
+          39.99644,
+          -1.00466
+        ],
+        "navic": [
+          45.45193,
+          1.46556
+        ],
+        "fused": [
+          43.21607,
+          0.45317
+        ],
+        "kf": [
+          42.94676,
+          0.92873
+        ],
+        "alt": 20.107,
+        "speed": 11.261,
+        "baro": 20.198,
+        "battery": 97.6,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 10.25,
+      "frame": "frames/00041.png",
+      "frame_time": 10.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 10.0,
+        "gps": [
+          39.99644,
+          -1.00466
+        ],
+        "navic": [
+          45.45193,
+          1.46556
+        ],
+        "fused": [
+          43.21607,
+          0.45317
+        ],
+        "kf": [
+          42.94676,
+          0.92873
+        ],
+        "alt": 20.107,
+        "speed": 11.261,
+        "baro": 20.198,
+        "battery": 97.6,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 10.5,
+      "frame": "frames/00042.png",
+      "frame_time": 10.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 10.0,
+        "gps": [
+          39.99644,
+          -1.00466
+        ],
+        "navic": [
+          45.45193,
+          1.46556
+        ],
+        "fused": [
+          43.21607,
+          0.45317
+        ],
+        "kf": [
+          42.94676,
+          0.92873
+        ],
+        "alt": 20.107,
+        "speed": 11.261,
+        "baro": 20.198,
+        "battery": 97.6,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 10.75,
+      "frame": "frames/00043.png",
+      "frame_time": 10.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 10.0,
+        "gps": [
+          39.99644,
+          -1.00466
+        ],
+        "navic": [
+          45.45193,
+          1.46556
+        ],
+        "fused": [
+          43.21607,
+          0.45317
+        ],
+        "kf": [
+          42.94676,
+          0.92873
+        ],
+        "alt": 20.107,
+        "speed": 11.261,
+        "baro": 20.198,
+        "battery": 97.6,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 11.0,
+      "frame": "frames/00044.png",
+      "frame_time": 11.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 11.0,
+        "gps": [
+          55.26013,
+          -1.38706
+        ],
+        "navic": [
+          58.45125,
+          -0.47826
+        ],
+        "fused": [
+          57.14341,
+          -0.85072
+        ],
+        "kf": [
+          56.18089,
+          -0.33876
+        ],
+        "alt": 19.809,
+        "speed": 11.261,
+        "baro": 19.717,
+        "battery": 97.36,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 11.25,
+      "frame": "frames/00045.png",
+      "frame_time": 11.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 11.0,
+        "gps": [
+          55.26013,
+          -1.38706
+        ],
+        "navic": [
+          58.45125,
+          -0.47826
+        ],
+        "fused": [
+          57.14341,
+          -0.85072
+        ],
+        "kf": [
+          56.18089,
+          -0.33876
+        ],
+        "alt": 19.809,
+        "speed": 11.261,
+        "baro": 19.717,
+        "battery": 97.36,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 11.5,
+      "frame": "frames/00046.png",
+      "frame_time": 11.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 11.0,
+        "gps": [
+          55.26013,
+          -1.38706
+        ],
+        "navic": [
+          58.45125,
+          -0.47826
+        ],
+        "fused": [
+          57.14341,
+          -0.85072
+        ],
+        "kf": [
+          56.18089,
+          -0.33876
+        ],
+        "alt": 19.809,
+        "speed": 11.261,
+        "baro": 19.717,
+        "battery": 97.36,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 11.75,
+      "frame": "frames/00047.png",
+      "frame_time": 11.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 11.0,
+        "gps": [
+          55.26013,
+          -1.38706
+        ],
+        "navic": [
+          58.45125,
+          -0.47826
+        ],
+        "fused": [
+          57.14341,
+          -0.85072
+        ],
+        "kf": [
+          56.18089,
+          -0.33876
+        ],
+        "alt": 19.809,
+        "speed": 11.261,
+        "baro": 19.717,
+        "battery": 97.36,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 12.0,
+      "frame": "frames/00048.png",
+      "frame_time": 12.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "blocked",
+      "baseline": "blocked",
+      "box": [
+        122,
+        56,
+        138,
+        67
+      ],
+      "score": 0.9762,
+      "telemetry": {
+        "time_s": 12.0,
+        "gps": [
+          64.80921,
+          1.49148
+        ],
+        "navic": [
+          67.92363,
+          1.72621
+        ],
+        "fused": [
+          66.64723,
+          1.63001
+        ],
+        "kf": [
+          67.20295,
+          0.80079
+        ],
+        "alt": 19.936,
+        "speed": 11.261,
+        "baro": 20.04,
+        "battery": 97.12,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 12.25,
+      "frame": "frames/00049.png",
+      "frame_time": 12.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "blocked",
+      "baseline": "blocked",
+      "box": [
+        123,
+        56,
+        139,
+        67
+      ],
+      "score": 0.9762,
+      "telemetry": {
+        "time_s": 12.0,
+        "gps": [
+          64.80921,
+          1.49148
+        ],
+        "navic": [
+          67.92363,
+          1.72621
+        ],
+        "fused": [
+          66.64723,
+          1.63001
+        ],
+        "kf": [
+          67.20295,
+          0.80079
+        ],
+        "alt": 19.936,
+        "speed": 11.261,
+        "baro": 20.04,
+        "battery": 97.12,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 12.5,
+      "frame": "frames/00050.png",
+      "frame_time": 12.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "blocked",
+      "baseline": "blocked",
+      "box": [
+        124,
+        56,
+        140,
+        67
+      ],
+      "score": 0.9762,
+      "telemetry": {
+        "time_s": 12.0,
+        "gps": [
+          64.80921,
+          1.49148
+        ],
+        "navic": [
+          67.92363,
+          1.72621
+        ],
+        "fused": [
+          66.64723,
+          1.63001
+        ],
+        "kf": [
+          67.20295,
+          0.80079
+        ],
+        "alt": 19.936,
+        "speed": 11.261,
+        "baro": 20.04,
+        "battery": 97.12,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 12.75,
+      "frame": "frames/00051.png",
+      "frame_time": 12.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "blocked",
+      "baseline": "blocked",
+      "box": [
+        125,
+        56,
+        141,
+        67
+      ],
+      "score": 0.9762,
+      "telemetry": {
+        "time_s": 12.0,
+        "gps": [
+          64.80921,
+          1.49148
+        ],
+        "navic": [
+          67.92363,
+          1.72621
+        ],
+        "fused": [
+          66.64723,
+          1.63001
+        ],
+        "kf": [
+          67.20295,
+          0.80079
+        ],
+        "alt": 19.936,
+        "speed": 11.261,
+        "baro": 20.04,
+        "battery": 97.12,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 13.0,
+      "frame": "frames/00052.png",
+      "frame_time": 13.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "blocked",
+      "baseline": "blocked",
+      "box": [
+        127,
+        56,
+        143,
+        67
+      ],
+      "score": 0.9762,
+      "telemetry": {
+        "time_s": 13.0,
+        "gps": [
+          80.7056,
+          -0.92804
+        ],
+        "navic": [
+          79.97077,
+          -1.65481
+        ],
+        "fused": [
+          80.27193,
+          -1.35695
+        ],
+        "kf": [
+          79.81528,
+          -0.60207
+        ],
+        "alt": 19.946,
+        "speed": 11.261,
+        "baro": 19.905,
+        "battery": 96.88,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 13.25,
+      "frame": "frames/00053.png",
+      "frame_time": 13.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "blocked",
+      "baseline": "blocked",
+      "box": [
+        128,
+        56,
+        144,
+        67
+      ],
+      "score": 0.9762,
+      "telemetry": {
+        "time_s": 13.0,
+        "gps": [
+          80.7056,
+          -0.92804
+        ],
+        "navic": [
+          79.97077,
+          -1.65481
+        ],
+        "fused": [
+          80.27193,
+          -1.35695
+        ],
+        "kf": [
+          79.81528,
+          -0.60207
+        ],
+        "alt": 19.946,
+        "speed": 11.261,
+        "baro": 19.905,
+        "battery": 96.88,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 13.5,
+      "frame": "frames/00054.png",
+      "frame_time": 13.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "blocked",
+      "baseline": "blocked",
+      "box": [
+        129,
+        56,
+        145,
+        67
+      ],
+      "score": 0.9762,
+      "telemetry": {
+        "time_s": 13.0,
+        "gps": [
+          80.7056,
+          -0.92804
+        ],
+        "navic": [
+          79.97077,
+          -1.65481
+        ],
+        "fused": [
+          80.27193,
+          -1.35695
+        ],
+        "kf": [
+          79.81528,
+          -0.60207
+        ],
+        "alt": 19.946,
+        "speed": 11.261,
+        "baro": 19.905,
+        "battery": 96.88,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 13.75,
+      "frame": "frames/00055.png",
+      "frame_time": 13.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "blocked",
+      "baseline": "blocked",
+      "box": [
+        130,
+        56,
+        146,
+        67
+      ],
+      "score": 0.9762,
+      "telemetry": {
+        "time_s": 13.0,
+        "gps": [
+          80.7056,
+          -0.92804
+        ],
+        "navic": [
+          79.97077,
+          -1.65481
+        ],
+        "fused": [
+          80.27193,
+          -1.35695
+        ],
+        "kf": [
+          79.81528,
+          -0.60207
+        ],
+        "alt": 19.946,
+        "speed": 11.261,
+        "baro": 19.905,
+        "battery": 96.88,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 14.0,
+      "frame": "frames/00056.png",
+      "frame_time": 14.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "blocked",
+      "baseline": "blocked",
+      "box": [
+        132,
+        56,
+        148,
+        67
+      ],
+      "score": 0.9762,
+      "telemetry": {
+        "time_s": 14.0,
+        "gps": [
+          86.50257,
+          1.46092
+        ],
+        "navic": [
+          88.91658,
+          0.03124
+        ],
+        "fused": [
+          87.92723,
+          0.61717
+        ],
+        "kf": [
+          89.15503,
+          0.04479
+        ],
+        "alt": 20.072,
+        "speed": 11.261,
+        "baro": 20.112,
+        "battery": 96.64,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 14.25,
+      "frame": "frames/00057.png",
+      "frame_time": 14.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "blocked",
+      "baseline": "blocked",
+      "box": [
+        133,
+        56,
+        149,
+        67
+      ],
+      "score": 0.9762,
+      "telemetry": {
+        "time_s": 14.0,
+        "gps": [
+          86.50257,
+          1.46092
+        ],
+        "navic": [
+          88.91658,
+          0.03124
+        ],
+        "fused": [
+          87.92723,
+          0.61717
+        ],
+        "kf": [
+          89.15503,
+          0.04479
+        ],
+        "alt": 20.072,
+        "speed": 11.261,
+        "baro": 20.112,
+        "battery": 96.64,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 14.5,
+      "frame": "frames/00058.png",
+      "frame_time": 14.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "blocked",
+      "baseline": "blocked",
+      "box": [
+        134,
+        56,
+        150,
+        67
+      ],
+      "score": 0.9762,
+      "telemetry": {
+        "time_s": 14.0,
+        "gps": [
+          86.50257,
+          1.46092
+        ],
+        "navic": [
+          88.91658,
+          0.03124
+        ],
+        "fused": [
+          87.92723,
+          0.61717
+        ],
+        "kf": [
+          89.15503,
+          0.04479
+        ],
+        "alt": 20.072,
+        "speed": 11.261,
+        "baro": 20.112,
+        "battery": 96.64,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 14.75,
+      "frame": "frames/00059.png",
+      "frame_time": 14.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "blocked",
+      "baseline": "blocked",
+      "box": [
+        135,
+        56,
+        151,
+        67
+      ],
+      "score": 0.9762,
+      "telemetry": {
+        "time_s": 14.0,
+        "gps": [
+          86.50257,
+          1.46092
+        ],
+        "navic": [
+          88.91658,
+          0.03124
+        ],
+        "fused": [
+          87.92723,
+          0.61717
+        ],
+        "kf": [
+          89.15503,
+          0.04479
+        ],
+        "alt": 20.072,
+        "speed": 11.261,
+        "baro": 20.112,
+        "battery": 96.64,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 15.0,
+      "frame": "frames/00060.png",
+      "frame_time": 15.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "blocked",
+      "baseline": "blocked",
+      "box": [
+        137,
+        56,
+        153,
+        67
+      ],
+      "score": 0.9762,
+      "telemetry": {
+        "time_s": 15.0,
+        "gps": [
+          103.34751,
+          -0.29546
+        ],
+        "navic": [
+          100.29311,
+          -0.1993
+        ],
+        "fused": [
+          101.54491,
+          -0.23871
+        ],
+        "kf": [
+          100.98138,
+          -0.1247
+        ],
+        "alt": 19.747,
+        "speed": 11.261,
+        "baro": 19.638,
+        "battery": 96.4,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 15.25,
+      "frame": "frames/00061.png",
+      "frame_time": 15.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "blocked",
+      "baseline": "blocked",
+      "box": [
+        138,
+        56,
+        154,
+        67
+      ],
+      "score": 0.9762,
+      "telemetry": {
+        "time_s": 15.0,
+        "gps": [
+          103.34751,
+          -0.29546
+        ],
+        "navic": [
+          100.29311,
+          -0.1993
+        ],
+        "fused": [
+          101.54491,
+          -0.23871
+        ],
+        "kf": [
+          100.98138,
+          -0.1247
+        ],
+        "alt": 19.747,
+        "speed": 11.261,
+        "baro": 19.638,
+        "battery": 96.4,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 15.5,
+      "frame": "frames/00062.png",
+      "frame_time": 15.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "blocked",
+      "baseline": "blocked",
+      "box": [
+        139,
+        56,
+        155,
+        67
+      ],
+      "score": 0.9762,
+      "telemetry": {
+        "time_s": 15.0,
+        "gps": [
+          103.34751,
+          -0.29546
+        ],
+        "navic": [
+          100.29311,
+          -0.1993
+        ],
+        "fused": [
+          101.54491,
+          -0.23871
+        ],
+        "kf": [
+          100.98138,
+          -0.1247
+        ],
+        "alt": 19.747,
+        "speed": 11.261,
+        "baro": 19.638,
+        "battery": 96.4,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 15.75,
+      "frame": "frames/00063.png",
+      "frame_time": 15.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "blocked",
+      "baseline": "blocked",
+      "box": [
+        80,
+        56,
+        96,
+        67
+      ],
+      "score": 0.9762,
+      "telemetry": {
+        "time_s": 15.0,
+        "gps": [
+          103.34751,
+          -0.29546
+        ],
+        "navic": [
+          100.29311,
+          -0.1993
+        ],
+        "fused": [
+          101.54491,
+          -0.23871
+        ],
+        "kf": [
+          100.98138,
+          -0.1247
+        ],
+        "alt": 19.747,
+        "speed": 11.261,
+        "baro": 19.638,
+        "battery": 96.4,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 16.0,
+      "frame": "frames/00064.png",
+      "frame_time": 16.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "blocked",
+      "baseline": "blocked",
+      "box": [
+        82,
+        56,
+        98,
+        67
+      ],
+      "score": 0.9762,
+      "telemetry": {
+        "time_s": 16.0,
+        "gps": [
+          108.64451,
+          -2.99174
+        ],
+        "navic": [
+          113.61205,
+          -2.2637
+        ],
+        "fused": [
+          111.57617,
+          -2.56208
+        ],
+        "kf": [
+          111.78388,
+          -1.84269
+        ],
+        "alt": 19.943,
+        "speed": 11.261,
+        "baro": 20.325,
+        "battery": 96.16,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 16.25,
+      "frame": "frames/00065.png",
+      "frame_time": 16.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "blocked",
+      "baseline": "blocked",
+      "box": [
+        83,
+        56,
+        99,
+        67
+      ],
+      "score": 0.9762,
+      "telemetry": {
+        "time_s": 16.0,
+        "gps": [
+          108.64451,
+          -2.99174
+        ],
+        "navic": [
+          113.61205,
+          -2.2637
+        ],
+        "fused": [
+          111.57617,
+          -2.56208
+        ],
+        "kf": [
+          111.78388,
+          -1.84269
+        ],
+        "alt": 19.943,
+        "speed": 11.261,
+        "baro": 20.325,
+        "battery": 96.16,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 16.5,
+      "frame": "frames/00066.png",
+      "frame_time": 16.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "blocked",
+      "baseline": "blocked",
+      "box": [
+        84,
+        56,
+        100,
+        67
+      ],
+      "score": 0.9762,
+      "telemetry": {
+        "time_s": 16.0,
+        "gps": [
+          108.64451,
+          -2.99174
+        ],
+        "navic": [
+          113.61205,
+          -2.2637
+        ],
+        "fused": [
+          111.57617,
+          -2.56208
+        ],
+        "kf": [
+          111.78388,
+          -1.84269
+        ],
+        "alt": 19.943,
+        "speed": 11.261,
+        "baro": 20.325,
+        "battery": 96.16,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 16.75,
+      "frame": "frames/00067.png",
+      "frame_time": 16.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "blocked",
+      "baseline": "blocked",
+      "box": [
+        85,
+        56,
+        101,
+        67
+      ],
+      "score": 0.9762,
+      "telemetry": {
+        "time_s": 16.0,
+        "gps": [
+          108.64451,
+          -2.99174
+        ],
+        "navic": [
+          113.61205,
+          -2.2637
+        ],
+        "fused": [
+          111.57617,
+          -2.56208
+        ],
+        "kf": [
+          111.78388,
+          -1.84269
+        ],
+        "alt": 19.943,
+        "speed": 11.261,
+        "baro": 20.325,
+        "battery": 96.16,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 17.0,
+      "frame": "frames/00068.png",
+      "frame_time": 17.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "blocked",
+      "baseline": "blocked",
+      "box": [
+        87,
+        56,
+        103,
+        67
+      ],
+      "score": 0.9762,
+      "telemetry": {
+        "time_s": 17.0,
+        "gps": [
+          122.80508,
+          2.21255
+        ],
+        "navic": [
+          121.53983,
+          -0.51359
+        ],
+        "fused": [
+          122.05838,
+          0.60368
+        ],
+        "kf": [
+          122.27886,
+          -0.44562
+        ],
+        "alt": 19.857,
+        "speed": 11.261,
+        "baro": 19.915,
+        "battery": 95.92,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 17.25,
+      "frame": "frames/00069.png",
+      "frame_time": 17.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "blocked",
+      "baseline": "blocked",
+      "box": [
+        88,
+        56,
+        104,
+        67
+      ],
+      "score": 0.9762,
+      "telemetry": {
+        "time_s": 17.0,
+        "gps": [
+          122.80508,
+          2.21255
+        ],
+        "navic": [
+          121.53983,
+          -0.51359
+        ],
+        "fused": [
+          122.05838,
+          0.60368
+        ],
+        "kf": [
+          122.27886,
+          -0.44562
+        ],
+        "alt": 19.857,
+        "speed": 11.261,
+        "baro": 19.915,
+        "battery": 95.92,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 17.5,
+      "frame": "frames/00070.png",
+      "frame_time": 17.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "blocked",
+      "baseline": "blocked",
+      "box": [
+        89,
+        56,
+        105,
+        67
+      ],
+      "score": 0.9762,
+      "telemetry": {
+        "time_s": 17.0,
+        "gps": [
+          122.80508,
+          2.21255
+        ],
+        "navic": [
+          121.53983,
+          -0.51359
+        ],
+        "fused": [
+          122.05838,
+          0.60368
+        ],
+        "kf": [
+          122.27886,
+          -0.44562
+        ],
+        "alt": 19.857,
+        "speed": 11.261,
+        "baro": 19.915,
+        "battery": 95.92,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 17.75,
+      "frame": "frames/00071.png",
+      "frame_time": 17.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "blocked",
+      "baseline": "blocked",
+      "box": [
+        90,
+        56,
+        106,
+        67
+      ],
+      "score": 0.9762,
+      "telemetry": {
+        "time_s": 17.0,
+        "gps": [
+          122.80508,
+          2.21255
+        ],
+        "navic": [
+          121.53983,
+          -0.51359
+        ],
+        "fused": [
+          122.05838,
+          0.60368
+        ],
+        "kf": [
+          122.27886,
+          -0.44562
+        ],
+        "alt": 19.857,
+        "speed": 11.261,
+        "baro": 19.915,
+        "battery": 95.92,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 18.0,
+      "frame": "frames/00072.png",
+      "frame_time": 18.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "blocked",
+      "baseline": "blocked",
+      "box": [
+        92,
+        56,
+        108,
+        67
+      ],
+      "score": 0.9762,
+      "telemetry": {
+        "time_s": 18.0,
+        "gps": [
+          137.65606,
+          -5.18196
+        ],
+        "navic": [
+          136.22119,
+          0.59434
+        ],
+        "fused": [
+          136.80925,
+          -1.773
+        ],
+        "kf": [
+          135.65302,
+          -1.25577
+        ],
+        "alt": 19.911,
+        "speed": 11.261,
+        "baro": 19.638,
+        "battery": 95.68,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 18.25,
+      "frame": "frames/00073.png",
+      "frame_time": 18.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "blocked",
+      "baseline": "blocked",
+      "box": [
+        93,
+        56,
+        109,
+        67
+      ],
+      "score": 0.9762,
+      "telemetry": {
+        "time_s": 18.0,
+        "gps": [
+          137.65606,
+          -5.18196
+        ],
+        "navic": [
+          136.22119,
+          0.59434
+        ],
+        "fused": [
+          136.80925,
+          -1.773
+        ],
+        "kf": [
+          135.65302,
+          -1.25577
+        ],
+        "alt": 19.911,
+        "speed": 11.261,
+        "baro": 19.638,
+        "battery": 95.68,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 18.5,
+      "frame": "frames/00074.png",
+      "frame_time": 18.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "blocked",
+      "baseline": "blocked",
+      "box": [
+        94,
+        56,
+        110,
+        67
+      ],
+      "score": 0.9762,
+      "telemetry": {
+        "time_s": 18.0,
+        "gps": [
+          137.65606,
+          -5.18196
+        ],
+        "navic": [
+          136.22119,
+          0.59434
+        ],
+        "fused": [
+          136.80925,
+          -1.773
+        ],
+        "kf": [
+          135.65302,
+          -1.25577
+        ],
+        "alt": 19.911,
+        "speed": 11.261,
+        "baro": 19.638,
+        "battery": 95.68,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 18.75,
+      "frame": "frames/00075.png",
+      "frame_time": 18.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "blocked",
+      "baseline": "blocked",
+      "box": [
+        95,
+        56,
+        111,
+        67
+      ],
+      "score": 0.9762,
+      "telemetry": {
+        "time_s": 18.0,
+        "gps": [
+          137.65606,
+          -5.18196
+        ],
+        "navic": [
+          136.22119,
+          0.59434
+        ],
+        "fused": [
+          136.80925,
+          -1.773
+        ],
+        "kf": [
+          135.65302,
+          -1.25577
+        ],
+        "alt": 19.911,
+        "speed": 11.261,
+        "baro": 19.638,
+        "battery": 95.68,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 19.0,
+      "frame": "frames/00076.png",
+      "frame_time": 19.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 19.0,
+        "gps": [
+          146.61278,
+          -1.58848
+        ],
+        "navic": [
+          146.97809,
+          0.05463
+        ],
+        "fused": [
+          146.82837,
+          -0.61878
+        ],
+        "kf": [
+          147.15532,
+          -0.90525
+        ],
+        "alt": 20.24,
+        "speed": 11.261,
+        "baro": 19.94,
+        "battery": 95.44,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 19.25,
+      "frame": "frames/00077.png",
+      "frame_time": 19.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 19.0,
+        "gps": [
+          146.61278,
+          -1.58848
+        ],
+        "navic": [
+          146.97809,
+          0.05463
+        ],
+        "fused": [
+          146.82837,
+          -0.61878
+        ],
+        "kf": [
+          147.15532,
+          -0.90525
+        ],
+        "alt": 20.24,
+        "speed": 11.261,
+        "baro": 19.94,
+        "battery": 95.44,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 19.5,
+      "frame": "frames/00078.png",
+      "frame_time": 19.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 19.0,
+        "gps": [
+          146.61278,
+          -1.58848
+        ],
+        "navic": [
+          146.97809,
+          0.05463
+        ],
+        "fused": [
+          146.82837,
+          -0.61878
+        ],
+        "kf": [
+          147.15532,
+          -0.90525
+        ],
+        "alt": 20.24,
+        "speed": 11.261,
+        "baro": 19.94,
+        "battery": 95.44,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 19.75,
+      "frame": "frames/00079.png",
+      "frame_time": 19.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 19.0,
+        "gps": [
+          146.61278,
+          -1.58848
+        ],
+        "navic": [
+          146.97809,
+          0.05463
+        ],
+        "fused": [
+          146.82837,
+          -0.61878
+        ],
+        "kf": [
+          147.15532,
+          -0.90525
+        ],
+        "alt": 20.24,
+        "speed": 11.261,
+        "baro": 19.94,
+        "battery": 95.44,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 20.0,
+      "frame": "frames/00080.png",
+      "frame_time": 20.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "blocked",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 20.0,
+        "gps": null,
+        "navic": [
+          158.20765,
+          3.39797
+        ],
+        "fused": [
+          158.20765,
+          3.39797
+        ],
+        "kf": [
+          158.53216,
+          1.60632
+        ],
+        "alt": 20.125,
+        "speed": 11.261,
+        "baro": 20.089,
+        "battery": 95.2,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 20.25,
+      "frame": "frames/00081.png",
+      "frame_time": 20.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "blocked",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 20.0,
+        "gps": null,
+        "navic": [
+          158.20765,
+          3.39797
+        ],
+        "fused": [
+          158.20765,
+          3.39797
+        ],
+        "kf": [
+          158.53216,
+          1.60632
+        ],
+        "alt": 20.125,
+        "speed": 11.261,
+        "baro": 20.089,
+        "battery": 95.2,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 20.5,
+      "frame": "frames/00082.png",
+      "frame_time": 20.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "blocked",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 20.0,
+        "gps": null,
+        "navic": [
+          158.20765,
+          3.39797
+        ],
+        "fused": [
+          158.20765,
+          3.39797
+        ],
+        "kf": [
+          158.53216,
+          1.60632
+        ],
+        "alt": 20.125,
+        "speed": 11.261,
+        "baro": 20.089,
+        "battery": 95.2,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 20.75,
+      "frame": "frames/00083.png",
+      "frame_time": 20.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "blocked",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 20.0,
+        "gps": null,
+        "navic": [
+          158.20765,
+          3.39797
+        ],
+        "fused": [
+          158.20765,
+          3.39797
+        ],
+        "kf": [
+          158.53216,
+          1.60632
+        ],
+        "alt": 20.125,
+        "speed": 11.261,
+        "baro": 20.089,
+        "battery": 95.2,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 21.0,
+      "frame": "frames/00084.png",
+      "frame_time": 21.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "blocked",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 21.0,
+        "gps": null,
+        "navic": [
+          167.31954,
+          -2.31644
+        ],
+        "fused": [
+          167.31954,
+          -2.31644
+        ],
+        "kf": [
+          168.32033,
+          -0.36441
+        ],
+        "alt": 19.942,
+        "speed": 11.261,
+        "baro": 19.656,
+        "battery": 94.96,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 21.25,
+      "frame": "frames/00085.png",
+      "frame_time": 21.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "blocked",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 21.0,
+        "gps": null,
+        "navic": [
+          167.31954,
+          -2.31644
+        ],
+        "fused": [
+          167.31954,
+          -2.31644
+        ],
+        "kf": [
+          168.32033,
+          -0.36441
+        ],
+        "alt": 19.942,
+        "speed": 11.261,
+        "baro": 19.656,
+        "battery": 94.96,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 21.5,
+      "frame": "frames/00086.png",
+      "frame_time": 21.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "blocked",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 21.0,
+        "gps": null,
+        "navic": [
+          167.31954,
+          -2.31644
+        ],
+        "fused": [
+          167.31954,
+          -2.31644
+        ],
+        "kf": [
+          168.32033,
+          -0.36441
+        ],
+        "alt": 19.942,
+        "speed": 11.261,
+        "baro": 19.656,
+        "battery": 94.96,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 21.75,
+      "frame": "frames/00087.png",
+      "frame_time": 21.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "blocked",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 21.0,
+        "gps": null,
+        "navic": [
+          167.31954,
+          -2.31644
+        ],
+        "fused": [
+          167.31954,
+          -2.31644
+        ],
+        "kf": [
+          168.32033,
+          -0.36441
+        ],
+        "alt": 19.942,
+        "speed": 11.261,
+        "baro": 19.656,
+        "battery": 94.96,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 22.0,
+      "frame": "frames/00088.png",
+      "frame_time": 22.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "blocked",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 22.0,
+        "gps": null,
+        "navic": [
+          176.50316,
+          -2.53895
+        ],
+        "fused": [
+          176.50316,
+          -2.53895
+        ],
+        "kf": [
+          177.35966,
+          -1.89717
+        ],
+        "alt": 20.047,
+        "speed": 11.261,
+        "baro": 20.21,
+        "battery": 94.72,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 22.25,
+      "frame": "frames/00089.png",
+      "frame_time": 22.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "blocked",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 22.0,
+        "gps": null,
+        "navic": [
+          176.50316,
+          -2.53895
+        ],
+        "fused": [
+          176.50316,
+          -2.53895
+        ],
+        "kf": [
+          177.35966,
+          -1.89717
+        ],
+        "alt": 20.047,
+        "speed": 11.261,
+        "baro": 20.21,
+        "battery": 94.72,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 22.5,
+      "frame": "frames/00090.png",
+      "frame_time": 22.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "blocked",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 22.0,
+        "gps": null,
+        "navic": [
+          176.50316,
+          -2.53895
+        ],
+        "fused": [
+          176.50316,
+          -2.53895
+        ],
+        "kf": [
+          177.35966,
+          -1.89717
+        ],
+        "alt": 20.047,
+        "speed": 11.261,
+        "baro": 20.21,
+        "battery": 94.72,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 22.75,
+      "frame": "frames/00091.png",
+      "frame_time": 22.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "blocked",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 22.0,
+        "gps": null,
+        "navic": [
+          176.50316,
+          -2.53895
+        ],
+        "fused": [
+          176.50316,
+          -2.53895
+        ],
+        "kf": [
+          177.35966,
+          -1.89717
+        ],
+        "alt": 20.047,
+        "speed": 11.261,
+        "baro": 20.21,
+        "battery": 94.72,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 23.0,
+      "frame": "frames/00092.png",
+      "frame_time": 23.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "blocked",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 23.0,
+        "gps": null,
+        "navic": [
+          192.47747,
+          -2.47385
+        ],
+        "fused": [
+          192.47747,
+          -2.47385
+        ],
+        "kf": [
+          190.6122,
+          -2.60709
+        ],
+        "alt": 19.68,
+        "speed": 11.261,
+        "baro": 20.067,
+        "battery": 94.48,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 23.25,
+      "frame": "frames/00093.png",
+      "frame_time": 23.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "blocked",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 23.0,
+        "gps": null,
+        "navic": [
+          192.47747,
+          -2.47385
+        ],
+        "fused": [
+          192.47747,
+          -2.47385
+        ],
+        "kf": [
+          190.6122,
+          -2.60709
+        ],
+        "alt": 19.68,
+        "speed": 11.261,
+        "baro": 20.067,
+        "battery": 94.48,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 23.5,
+      "frame": "frames/00094.png",
+      "frame_time": 23.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "blocked",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 23.0,
+        "gps": null,
+        "navic": [
+          192.47747,
+          -2.47385
+        ],
+        "fused": [
+          192.47747,
+          -2.47385
+        ],
+        "kf": [
+          190.6122,
+          -2.60709
+        ],
+        "alt": 19.68,
+        "speed": 11.261,
+        "baro": 20.067,
+        "battery": 94.48,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 23.75,
+      "frame": "frames/00095.png",
+      "frame_time": 23.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "blocked",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 23.0,
+        "gps": null,
+        "navic": [
+          192.47747,
+          -2.47385
+        ],
+        "fused": [
+          192.47747,
+          -2.47385
+        ],
+        "kf": [
+          190.6122,
+          -2.60709
+        ],
+        "alt": 19.68,
+        "speed": 11.261,
+        "baro": 20.067,
+        "battery": 94.48,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 24.0,
+      "frame": "frames/00096.png",
+      "frame_time": 24.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 24.0,
+        "gps": null,
+        "navic": [
+          201.17246,
+          -0.35198
+        ],
+        "fused": [
+          201.17246,
+          -0.35198
+        ],
+        "kf": [
+          201.52715,
+          -1.43407
+        ],
+        "alt": 20.16,
+        "speed": 11.261,
+        "baro": 20.039,
+        "battery": 94.24,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 24.25,
+      "frame": "frames/00097.png",
+      "frame_time": 24.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 24.0,
+        "gps": null,
+        "navic": [
+          201.17246,
+          -0.35198
+        ],
+        "fused": [
+          201.17246,
+          -0.35198
+        ],
+        "kf": [
+          201.52715,
+          -1.43407
+        ],
+        "alt": 20.16,
+        "speed": 11.261,
+        "baro": 20.039,
+        "battery": 94.24,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 24.5,
+      "frame": "frames/00098.png",
+      "frame_time": 24.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 24.0,
+        "gps": null,
+        "navic": [
+          201.17246,
+          -0.35198
+        ],
+        "fused": [
+          201.17246,
+          -0.35198
+        ],
+        "kf": [
+          201.52715,
+          -1.43407
+        ],
+        "alt": 20.16,
+        "speed": 11.261,
+        "baro": 20.039,
+        "battery": 94.24,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 24.75,
+      "frame": "frames/00099.png",
+      "frame_time": 24.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 24.0,
+        "gps": null,
+        "navic": [
+          201.17246,
+          -0.35198
+        ],
+        "fused": [
+          201.17246,
+          -0.35198
+        ],
+        "kf": [
+          201.52715,
+          -1.43407
+        ],
+        "alt": 20.16,
+        "speed": 11.261,
+        "baro": 20.039,
+        "battery": 94.24,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 25.0,
+      "frame": "frames/00100.png",
+      "frame_time": 25.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 25.0,
+        "gps": null,
+        "navic": [
+          209.77726,
+          -1.21577
+        ],
+        "fused": [
+          209.77726,
+          -1.21577
+        ],
+        "kf": [
+          210.82158,
+          -1.2227
+        ],
+        "alt": 19.992,
+        "speed": 11.261,
+        "baro": 20.442,
+        "battery": 94.0,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 25.25,
+      "frame": "frames/00101.png",
+      "frame_time": 25.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 25.0,
+        "gps": null,
+        "navic": [
+          209.77726,
+          -1.21577
+        ],
+        "fused": [
+          209.77726,
+          -1.21577
+        ],
+        "kf": [
+          210.82158,
+          -1.2227
+        ],
+        "alt": 19.992,
+        "speed": 11.261,
+        "baro": 20.442,
+        "battery": 94.0,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 25.5,
+      "frame": "frames/00102.png",
+      "frame_time": 25.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 25.0,
+        "gps": null,
+        "navic": [
+          209.77726,
+          -1.21577
+        ],
+        "fused": [
+          209.77726,
+          -1.21577
+        ],
+        "kf": [
+          210.82158,
+          -1.2227
+        ],
+        "alt": 19.992,
+        "speed": 11.261,
+        "baro": 20.442,
+        "battery": 94.0,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 25.75,
+      "frame": "frames/00103.png",
+      "frame_time": 25.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 25.0,
+        "gps": null,
+        "navic": [
+          209.77726,
+          -1.21577
+        ],
+        "fused": [
+          209.77726,
+          -1.21577
+        ],
+        "kf": [
+          210.82158,
+          -1.2227
+        ],
+        "alt": 19.992,
+        "speed": 11.261,
+        "baro": 20.442,
+        "battery": 94.0,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 26.0,
+      "frame": "frames/00104.png",
+      "frame_time": 26.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 26.0,
+        "gps": null,
+        "navic": [
+          223.97699,
+          -2.96236
+        ],
+        "fused": [
+          223.97699,
+          -2.96236
+        ],
+        "kf": [
+          222.95692,
+          -2.28259
+        ],
+        "alt": 19.855,
+        "speed": 11.261,
+        "baro": 19.819,
+        "battery": 93.76,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 26.25,
+      "frame": "frames/00105.png",
+      "frame_time": 26.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 26.0,
+        "gps": null,
+        "navic": [
+          223.97699,
+          -2.96236
+        ],
+        "fused": [
+          223.97699,
+          -2.96236
+        ],
+        "kf": [
+          222.95692,
+          -2.28259
+        ],
+        "alt": 19.855,
+        "speed": 11.261,
+        "baro": 19.819,
+        "battery": 93.76,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 26.5,
+      "frame": "frames/00106.png",
+      "frame_time": 26.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 26.0,
+        "gps": null,
+        "navic": [
+          223.97699,
+          -2.96236
+        ],
+        "fused": [
+          223.97699,
+          -2.96236
+        ],
+        "kf": [
+          222.95692,
+          -2.28259
+        ],
+        "alt": 19.855,
+        "speed": 11.261,
+        "baro": 19.819,
+        "battery": 93.76,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 26.75,
+      "frame": "frames/00107.png",
+      "frame_time": 26.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 26.0,
+        "gps": null,
+        "navic": [
+          223.97699,
+          -2.96236
+        ],
+        "fused": [
+          223.97699,
+          -2.96236
+        ],
+        "kf": [
+          222.95692,
+          -2.28259
+        ],
+        "alt": 19.855,
+        "speed": 11.261,
+        "baro": 19.819,
+        "battery": 93.76,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 27.0,
+      "frame": "frames/00107.png",
+      "frame_time": 26.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 27.0,
+        "gps": null,
+        "navic": [
+          238.58271,
+          -2.25732
+        ],
+        "fused": [
+          238.58271,
+          -2.25732
+        ],
+        "kf": [
+          237.04073,
+          -2.42172
+        ],
+        "alt": 20.14,
+        "speed": 11.261,
+        "baro": 20.096,
+        "battery": 93.52,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 27.25,
+      "frame": "frames/00107.png",
+      "frame_time": 26.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 27.0,
+        "gps": null,
+        "navic": [
+          238.58271,
+          -2.25732
+        ],
+        "fused": [
+          238.58271,
+          -2.25732
+        ],
+        "kf": [
+          237.04073,
+          -2.42172
+        ],
+        "alt": 20.14,
+        "speed": 11.261,
+        "baro": 20.096,
+        "battery": 93.52,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 27.5,
+      "frame": "frames/00107.png",
+      "frame_time": 26.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 27.0,
+        "gps": null,
+        "navic": [
+          238.58271,
+          -2.25732
+        ],
+        "fused": [
+          238.58271,
+          -2.25732
+        ],
+        "kf": [
+          237.04073,
+          -2.42172
+        ],
+        "alt": 20.14,
+        "speed": 11.261,
+        "baro": 20.096,
+        "battery": 93.52,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 27.75,
+      "frame": "frames/00107.png",
+      "frame_time": 26.75,
+      "camera_ok": false,
+      "telemetry_ok": true,
+      "area": "unknown",
+      "baseline": "clear",
+      "box": null,
+      "score": null,
+      "telemetry": {
+        "time_s": 27.0,
+        "gps": null,
+        "navic": [
+          238.58271,
+          -2.25732
+        ],
+        "fused": [
+          238.58271,
+          -2.25732
+        ],
+        "kf": [
+          237.04073,
+          -2.42172
+        ],
+        "alt": 20.14,
+        "speed": 11.261,
+        "baro": 20.096,
+        "battery": 93.52,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 28.0,
+      "frame": "frames/00107.png",
+      "frame_time": 26.75,
+      "camera_ok": false,
+      "telemetry_ok": true,
+      "area": "unknown",
+      "baseline": "clear",
+      "box": null,
+      "score": null,
+      "telemetry": {
+        "time_s": 28.0,
+        "gps": null,
+        "navic": [
+          246.11078,
+          1.11518
+        ],
+        "fused": [
+          246.11078,
+          1.11518
+        ],
+        "kf": [
+          247.37514,
+          -0.22126
+        ],
+        "alt": 19.932,
+        "speed": 11.261,
+        "baro": 19.694,
+        "battery": 93.28,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 28.25,
+      "frame": "frames/00107.png",
+      "frame_time": 26.75,
+      "camera_ok": false,
+      "telemetry_ok": true,
+      "area": "unknown",
+      "baseline": "clear",
+      "box": null,
+      "score": null,
+      "telemetry": {
+        "time_s": 28.0,
+        "gps": null,
+        "navic": [
+          246.11078,
+          1.11518
+        ],
+        "fused": [
+          246.11078,
+          1.11518
+        ],
+        "kf": [
+          247.37514,
+          -0.22126
+        ],
+        "alt": 19.932,
+        "speed": 11.261,
+        "baro": 19.694,
+        "battery": 93.28,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 28.5,
+      "frame": "frames/00107.png",
+      "frame_time": 26.75,
+      "camera_ok": false,
+      "telemetry_ok": true,
+      "area": "unknown",
+      "baseline": "clear",
+      "box": null,
+      "score": null,
+      "telemetry": {
+        "time_s": 28.0,
+        "gps": null,
+        "navic": [
+          246.11078,
+          1.11518
+        ],
+        "fused": [
+          246.11078,
+          1.11518
+        ],
+        "kf": [
+          247.37514,
+          -0.22126
+        ],
+        "alt": 19.932,
+        "speed": 11.261,
+        "baro": 19.694,
+        "battery": 93.28,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 28.75,
+      "frame": "frames/00107.png",
+      "frame_time": 26.75,
+      "camera_ok": false,
+      "telemetry_ok": true,
+      "area": "unknown",
+      "baseline": "clear",
+      "box": null,
+      "score": null,
+      "telemetry": {
+        "time_s": 28.0,
+        "gps": null,
+        "navic": [
+          246.11078,
+          1.11518
+        ],
+        "fused": [
+          246.11078,
+          1.11518
+        ],
+        "kf": [
+          247.37514,
+          -0.22126
+        ],
+        "alt": 19.932,
+        "speed": 11.261,
+        "baro": 19.694,
+        "battery": 93.28,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 29.0,
+      "frame": "frames/00107.png",
+      "frame_time": 26.75,
+      "camera_ok": false,
+      "telemetry_ok": true,
+      "area": "unknown",
+      "baseline": "clear",
+      "box": null,
+      "score": null,
+      "telemetry": {
+        "time_s": 29.0,
+        "gps": null,
+        "navic": [
+          262.95674,
+          0.39998
+        ],
+        "fused": [
+          262.95674,
+          0.39998
+        ],
+        "kf": [
+          261.52309,
+          0.52919
+        ],
+        "alt": 19.982,
+        "speed": 11.261,
+        "baro": 20.071,
+        "battery": 93.04,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 29.25,
+      "frame": "frames/00107.png",
+      "frame_time": 26.75,
+      "camera_ok": false,
+      "telemetry_ok": true,
+      "area": "unknown",
+      "baseline": "clear",
+      "box": null,
+      "score": null,
+      "telemetry": {
+        "time_s": 29.0,
+        "gps": null,
+        "navic": [
+          262.95674,
+          0.39998
+        ],
+        "fused": [
+          262.95674,
+          0.39998
+        ],
+        "kf": [
+          261.52309,
+          0.52919
+        ],
+        "alt": 19.982,
+        "speed": 11.261,
+        "baro": 20.071,
+        "battery": 93.04,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 29.5,
+      "frame": "frames/00107.png",
+      "frame_time": 26.75,
+      "camera_ok": false,
+      "telemetry_ok": true,
+      "area": "unknown",
+      "baseline": "clear",
+      "box": null,
+      "score": null,
+      "telemetry": {
+        "time_s": 29.0,
+        "gps": null,
+        "navic": [
+          262.95674,
+          0.39998
+        ],
+        "fused": [
+          262.95674,
+          0.39998
+        ],
+        "kf": [
+          261.52309,
+          0.52919
+        ],
+        "alt": 19.982,
+        "speed": 11.261,
+        "baro": 20.071,
+        "battery": 93.04,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 29.75,
+      "frame": "frames/00107.png",
+      "frame_time": 26.75,
+      "camera_ok": false,
+      "telemetry_ok": true,
+      "area": "unknown",
+      "baseline": "clear",
+      "box": null,
+      "score": null,
+      "telemetry": {
+        "time_s": 29.0,
+        "gps": null,
+        "navic": [
+          262.95674,
+          0.39998
+        ],
+        "fused": [
+          262.95674,
+          0.39998
+        ],
+        "kf": [
+          261.52309,
+          0.52919
+        ],
+        "alt": 19.982,
+        "speed": 11.261,
+        "baro": 20.071,
+        "battery": 93.04,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 30.0,
+      "frame": "frames/00107.png",
+      "frame_time": 26.75,
+      "camera_ok": false,
+      "telemetry_ok": true,
+      "area": "unknown",
+      "baseline": "clear",
+      "box": null,
+      "score": null,
+      "telemetry": {
+        "time_s": 30.0,
+        "gps": [
+          274.18828,
+          0.65815
+        ],
+        "navic": [
+          269.24295,
+          2.76572
+        ],
+        "fused": [
+          271.26972,
+          1.90196
+        ],
+        "kf": [
+          272.01677,
+          1.78033
+        ],
+        "alt": 20.064,
+        "speed": 11.261,
+        "baro": 20.384,
+        "battery": 92.8,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 30.25,
+      "frame": "frames/00107.png",
+      "frame_time": 26.75,
+      "camera_ok": false,
+      "telemetry_ok": true,
+      "area": "unknown",
+      "baseline": "clear",
+      "box": null,
+      "score": null,
+      "telemetry": {
+        "time_s": 30.0,
+        "gps": [
+          274.18828,
+          0.65815
+        ],
+        "navic": [
+          269.24295,
+          2.76572
+        ],
+        "fused": [
+          271.26972,
+          1.90196
+        ],
+        "kf": [
+          272.01677,
+          1.78033
+        ],
+        "alt": 20.064,
+        "speed": 11.261,
+        "baro": 20.384,
+        "battery": 92.8,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 30.5,
+      "frame": "frames/00107.png",
+      "frame_time": 26.75,
+      "camera_ok": false,
+      "telemetry_ok": true,
+      "area": "unknown",
+      "baseline": "clear",
+      "box": null,
+      "score": null,
+      "telemetry": {
+        "time_s": 30.0,
+        "gps": [
+          274.18828,
+          0.65815
+        ],
+        "navic": [
+          269.24295,
+          2.76572
+        ],
+        "fused": [
+          271.26972,
+          1.90196
+        ],
+        "kf": [
+          272.01677,
+          1.78033
+        ],
+        "alt": 20.064,
+        "speed": 11.261,
+        "baro": 20.384,
+        "battery": 92.8,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 30.75,
+      "frame": "frames/00107.png",
+      "frame_time": 26.75,
+      "camera_ok": false,
+      "telemetry_ok": true,
+      "area": "unknown",
+      "baseline": "clear",
+      "box": null,
+      "score": null,
+      "telemetry": {
+        "time_s": 30.0,
+        "gps": [
+          274.18828,
+          0.65815
+        ],
+        "navic": [
+          269.24295,
+          2.76572
+        ],
+        "fused": [
+          271.26972,
+          1.90196
+        ],
+        "kf": [
+          272.01677,
+          1.78033
+        ],
+        "alt": 20.064,
+        "speed": 11.261,
+        "baro": 20.384,
+        "battery": 92.8,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 31.0,
+      "frame": "frames/00107.png",
+      "frame_time": 26.75,
+      "camera_ok": false,
+      "telemetry_ok": true,
+      "area": "unknown",
+      "baseline": "clear",
+      "box": null,
+      "score": null,
+      "telemetry": {
+        "time_s": 31.0,
+        "gps": [
+          282.08123,
+          -3.67341
+        ],
+        "navic": [
+          278.11113,
+          4.12732
+        ],
+        "fused": [
+          279.73822,
+          0.9303
+        ],
+        "kf": [
+          280.90122,
+          1.49867
+        ],
+        "alt": 20.259,
+        "speed": 11.261,
+        "baro": 19.955,
+        "battery": 92.56,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 31.25,
+      "frame": "frames/00107.png",
+      "frame_time": 26.75,
+      "camera_ok": false,
+      "telemetry_ok": true,
+      "area": "unknown",
+      "baseline": "clear",
+      "box": null,
+      "score": null,
+      "telemetry": {
+        "time_s": 31.0,
+        "gps": [
+          282.08123,
+          -3.67341
+        ],
+        "navic": [
+          278.11113,
+          4.12732
+        ],
+        "fused": [
+          279.73822,
+          0.9303
+        ],
+        "kf": [
+          280.90122,
+          1.49867
+        ],
+        "alt": 20.259,
+        "speed": 11.261,
+        "baro": 19.955,
+        "battery": 92.56,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 31.5,
+      "frame": "frames/00107.png",
+      "frame_time": 26.75,
+      "camera_ok": false,
+      "telemetry_ok": true,
+      "area": "unknown",
+      "baseline": "clear",
+      "box": null,
+      "score": null,
+      "telemetry": {
+        "time_s": 31.0,
+        "gps": [
+          282.08123,
+          -3.67341
+        ],
+        "navic": [
+          278.11113,
+          4.12732
+        ],
+        "fused": [
+          279.73822,
+          0.9303
+        ],
+        "kf": [
+          280.90122,
+          1.49867
+        ],
+        "alt": 20.259,
+        "speed": 11.261,
+        "baro": 19.955,
+        "battery": 92.56,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 31.75,
+      "frame": "frames/00107.png",
+      "frame_time": 26.75,
+      "camera_ok": false,
+      "telemetry_ok": true,
+      "area": "unknown",
+      "baseline": "clear",
+      "box": null,
+      "score": null,
+      "telemetry": {
+        "time_s": 31.0,
+        "gps": [
+          282.08123,
+          -3.67341
+        ],
+        "navic": [
+          278.11113,
+          4.12732
+        ],
+        "fused": [
+          279.73822,
+          0.9303
+        ],
+        "kf": [
+          280.90122,
+          1.49867
+        ],
+        "alt": 20.259,
+        "speed": 11.261,
+        "baro": 19.955,
+        "battery": 92.56,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 32.0,
+      "frame": "frames/00107.png",
+      "frame_time": 26.75,
+      "camera_ok": false,
+      "telemetry_ok": true,
+      "area": "unknown",
+      "baseline": "clear",
+      "box": null,
+      "score": null,
+      "telemetry": {
+        "time_s": 32.0,
+        "gps": [
+          291.64323,
+          4.38433
+        ],
+        "navic": [
+          290.02518,
+          -2.23682
+        ],
+        "fused": [
+          290.68832,
+          0.47677
+        ],
+        "kf": [
+          290.77131,
+          0.8717
+        ],
+        "alt": 20.096,
+        "speed": 11.261,
+        "baro": 19.901,
+        "battery": 92.32,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 32.25,
+      "frame": "frames/00107.png",
+      "frame_time": 26.75,
+      "camera_ok": false,
+      "telemetry_ok": true,
+      "area": "unknown",
+      "baseline": "clear",
+      "box": null,
+      "score": null,
+      "telemetry": {
+        "time_s": 32.0,
+        "gps": [
+          291.64323,
+          4.38433
+        ],
+        "navic": [
+          290.02518,
+          -2.23682
+        ],
+        "fused": [
+          290.68832,
+          0.47677
+        ],
+        "kf": [
+          290.77131,
+          0.8717
+        ],
+        "alt": 20.096,
+        "speed": 11.261,
+        "baro": 19.901,
+        "battery": 92.32,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 32.5,
+      "frame": "frames/00107.png",
+      "frame_time": 26.75,
+      "camera_ok": false,
+      "telemetry_ok": true,
+      "area": "unknown",
+      "baseline": "clear",
+      "box": null,
+      "score": null,
+      "telemetry": {
+        "time_s": 32.0,
+        "gps": [
+          291.64323,
+          4.38433
+        ],
+        "navic": [
+          290.02518,
+          -2.23682
+        ],
+        "fused": [
+          290.68832,
+          0.47677
+        ],
+        "kf": [
+          290.77131,
+          0.8717
+        ],
+        "alt": 20.096,
+        "speed": 11.261,
+        "baro": 19.901,
+        "battery": 92.32,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 32.75,
+      "frame": "frames/00107.png",
+      "frame_time": 26.75,
+      "camera_ok": false,
+      "telemetry_ok": true,
+      "area": "unknown",
+      "baseline": "clear",
+      "box": null,
+      "score": null,
+      "telemetry": {
+        "time_s": 32.0,
+        "gps": [
+          291.64323,
+          4.38433
+        ],
+        "navic": [
+          290.02518,
+          -2.23682
+        ],
+        "fused": [
+          290.68832,
+          0.47677
+        ],
+        "kf": [
+          290.77131,
+          0.8717
+        ],
+        "alt": 20.096,
+        "speed": 11.261,
+        "baro": 19.901,
+        "battery": 92.32,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 33.0,
+      "frame": "frames/00107.png",
+      "frame_time": 26.75,
+      "camera_ok": false,
+      "telemetry_ok": true,
+      "area": "unknown",
+      "baseline": "clear",
+      "box": null,
+      "score": null,
+      "telemetry": {
+        "time_s": 33.0,
+        "gps": [
+          304.03869,
+          -0.49033
+        ],
+        "navic": [
+          304.89799,
+          3.5187
+        ],
+        "fused": [
+          304.54582,
+          1.87565
+        ],
+        "kf": [
+          303.39707,
+          1.50076
+        ],
+        "alt": 20.014,
+        "speed": 11.261,
+        "baro": 20.161,
+        "battery": 92.08,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 33.25,
+      "frame": "frames/00107.png",
+      "frame_time": 26.75,
+      "camera_ok": false,
+      "telemetry_ok": true,
+      "area": "unknown",
+      "baseline": "clear",
+      "box": null,
+      "score": null,
+      "telemetry": {
+        "time_s": 33.0,
+        "gps": [
+          304.03869,
+          -0.49033
+        ],
+        "navic": [
+          304.89799,
+          3.5187
+        ],
+        "fused": [
+          304.54582,
+          1.87565
+        ],
+        "kf": [
+          303.39707,
+          1.50076
+        ],
+        "alt": 20.014,
+        "speed": 11.261,
+        "baro": 20.161,
+        "battery": 92.08,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 33.5,
+      "frame": "frames/00107.png",
+      "frame_time": 26.75,
+      "camera_ok": false,
+      "telemetry_ok": true,
+      "area": "unknown",
+      "baseline": "clear",
+      "box": null,
+      "score": null,
+      "telemetry": {
+        "time_s": 33.0,
+        "gps": [
+          304.03869,
+          -0.49033
+        ],
+        "navic": [
+          304.89799,
+          3.5187
+        ],
+        "fused": [
+          304.54582,
+          1.87565
+        ],
+        "kf": [
+          303.39707,
+          1.50076
+        ],
+        "alt": 20.014,
+        "speed": 11.261,
+        "baro": 20.161,
+        "battery": 92.08,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 33.75,
+      "frame": "frames/00107.png",
+      "frame_time": 26.75,
+      "camera_ok": false,
+      "telemetry_ok": true,
+      "area": "unknown",
+      "baseline": "clear",
+      "box": null,
+      "score": null,
+      "telemetry": {
+        "time_s": 33.0,
+        "gps": [
+          304.03869,
+          -0.49033
+        ],
+        "navic": [
+          304.89799,
+          3.5187
+        ],
+        "fused": [
+          304.54582,
+          1.87565
+        ],
+        "kf": [
+          303.39707,
+          1.50076
+        ],
+        "alt": 20.014,
+        "speed": 11.261,
+        "baro": 20.161,
+        "battery": 92.08,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 34.0,
+      "frame": "frames/00136.png",
+      "frame_time": 34.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "blocked",
+      "baseline": "blocked",
+      "box": [
+        112,
+        56,
+        128,
+        67
+      ],
+      "score": 0.9762,
+      "telemetry": {
+        "time_s": 34.0,
+        "gps": [
+          309.1648,
+          -0.14616
+        ],
+        "navic": [
+          313.20724,
+          -3.04703
+        ],
+        "fused": [
+          311.5505,
+          -1.85815
+        ],
+        "kf": [
+          312.5623,
+          -0.76518
+        ],
+        "alt": 19.868,
+        "speed": 11.261,
+        "baro": 19.916,
+        "battery": 91.84,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 34.25,
+      "frame": "frames/00137.png",
+      "frame_time": 34.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "blocked",
+      "baseline": "blocked",
+      "box": [
+        113,
+        56,
+        129,
+        67
+      ],
+      "score": 0.9762,
+      "telemetry": {
+        "time_s": 34.0,
+        "gps": [
+          309.1648,
+          -0.14616
+        ],
+        "navic": [
+          313.20724,
+          -3.04703
+        ],
+        "fused": [
+          311.5505,
+          -1.85815
+        ],
+        "kf": [
+          312.5623,
+          -0.76518
+        ],
+        "alt": 19.868,
+        "speed": 11.261,
+        "baro": 19.916,
+        "battery": 91.84,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 34.5,
+      "frame": "frames/00138.png",
+      "frame_time": 34.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "blocked",
+      "baseline": "blocked",
+      "box": [
+        114,
+        56,
+        130,
+        67
+      ],
+      "score": 0.9762,
+      "telemetry": {
+        "time_s": 34.0,
+        "gps": [
+          309.1648,
+          -0.14616
+        ],
+        "navic": [
+          313.20724,
+          -3.04703
+        ],
+        "fused": [
+          311.5505,
+          -1.85815
+        ],
+        "kf": [
+          312.5623,
+          -0.76518
+        ],
+        "alt": 19.868,
+        "speed": 11.261,
+        "baro": 19.916,
+        "battery": 91.84,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 34.75,
+      "frame": "frames/00139.png",
+      "frame_time": 34.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "blocked",
+      "baseline": "blocked",
+      "box": [
+        115,
+        56,
+        131,
+        67
+      ],
+      "score": 0.9762,
+      "telemetry": {
+        "time_s": 34.0,
+        "gps": [
+          309.1648,
+          -0.14616
+        ],
+        "navic": [
+          313.20724,
+          -3.04703
+        ],
+        "fused": [
+          311.5505,
+          -1.85815
+        ],
+        "kf": [
+          312.5623,
+          -0.76518
+        ],
+        "alt": 19.868,
+        "speed": 11.261,
+        "baro": 19.916,
+        "battery": 91.84,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 35.0,
+      "frame": "frames/00140.png",
+      "frame_time": 35.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 35.0,
+        "gps": [
+          329.32428,
+          -3.97918
+        ],
+        "navic": [
+          326.65316,
+          -1.21042
+        ],
+        "fused": [
+          327.74788,
+          -2.34516
+        ],
+        "kf": [
+          326.22478,
+          -2.23164
+        ],
+        "alt": 19.951,
+        "speed": 11.261,
+        "baro": 20.251,
+        "battery": 91.6,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 35.25,
+      "frame": "frames/00141.png",
+      "frame_time": 35.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 35.0,
+        "gps": [
+          329.32428,
+          -3.97918
+        ],
+        "navic": [
+          326.65316,
+          -1.21042
+        ],
+        "fused": [
+          327.74788,
+          -2.34516
+        ],
+        "kf": [
+          326.22478,
+          -2.23164
+        ],
+        "alt": 19.951,
+        "speed": 11.261,
+        "baro": 20.251,
+        "battery": 91.6,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 35.5,
+      "frame": "frames/00142.png",
+      "frame_time": 35.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 35.0,
+        "gps": [
+          329.32428,
+          -3.97918
+        ],
+        "navic": [
+          326.65316,
+          -1.21042
+        ],
+        "fused": [
+          327.74788,
+          -2.34516
+        ],
+        "kf": [
+          326.22478,
+          -2.23164
+        ],
+        "alt": 19.951,
+        "speed": 11.261,
+        "baro": 20.251,
+        "battery": 91.6,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 35.75,
+      "frame": "frames/00143.png",
+      "frame_time": 35.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 35.0,
+        "gps": [
+          329.32428,
+          -3.97918
+        ],
+        "navic": [
+          326.65316,
+          -1.21042
+        ],
+        "fused": [
+          327.74788,
+          -2.34516
+        ],
+        "kf": [
+          326.22478,
+          -2.23164
+        ],
+        "alt": 19.951,
+        "speed": 11.261,
+        "baro": 20.251,
+        "battery": 91.6,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 36.0,
+      "frame": "frames/00144.png",
+      "frame_time": 36.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 36.0,
+        "gps": [
+          339.45218,
+          4.01219
+        ],
+        "navic": [
+          337.45157,
+          -1.73986
+        ],
+        "fused": [
+          338.27149,
+          0.61754
+        ],
+        "kf": [
+          338.31422,
+          -0.65464
+        ],
+        "alt": 19.966,
+        "speed": 11.261,
+        "baro": 20.061,
+        "battery": 91.36,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 36.25,
+      "frame": "frames/00145.png",
+      "frame_time": 36.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 36.0,
+        "gps": [
+          339.45218,
+          4.01219
+        ],
+        "navic": [
+          337.45157,
+          -1.73986
+        ],
+        "fused": [
+          338.27149,
+          0.61754
+        ],
+        "kf": [
+          338.31422,
+          -0.65464
+        ],
+        "alt": 19.966,
+        "speed": 11.261,
+        "baro": 20.061,
+        "battery": 91.36,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 36.5,
+      "frame": "frames/00146.png",
+      "frame_time": 36.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 36.0,
+        "gps": [
+          339.45218,
+          4.01219
+        ],
+        "navic": [
+          337.45157,
+          -1.73986
+        ],
+        "fused": [
+          338.27149,
+          0.61754
+        ],
+        "kf": [
+          338.31422,
+          -0.65464
+        ],
+        "alt": 19.966,
+        "speed": 11.261,
+        "baro": 20.061,
+        "battery": 91.36,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 36.75,
+      "frame": "frames/00147.png",
+      "frame_time": 36.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 36.0,
+        "gps": [
+          339.45218,
+          4.01219
+        ],
+        "navic": [
+          337.45157,
+          -1.73986
+        ],
+        "fused": [
+          338.27149,
+          0.61754
+        ],
+        "kf": [
+          338.31422,
+          -0.65464
+        ],
+        "alt": 19.966,
+        "speed": 11.261,
+        "baro": 20.061,
+        "battery": 91.36,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 37.0,
+      "frame": "frames/00148.png",
+      "frame_time": 37.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 37.0,
+        "gps": [
+          349.62882,
+          -3.25316
+        ],
+        "navic": [
+          349.32532,
+          0.57057
+        ],
+        "fused": [
+          349.44971,
+          -0.99653
+        ],
+        "kf": [
+          349.75077,
+          -0.78823
+        ],
+        "alt": 20.378,
+        "speed": 11.261,
+        "baro": 20.469,
+        "battery": 91.12,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 37.25,
+      "frame": "frames/00149.png",
+      "frame_time": 37.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 37.0,
+        "gps": [
+          349.62882,
+          -3.25316
+        ],
+        "navic": [
+          349.32532,
+          0.57057
+        ],
+        "fused": [
+          349.44971,
+          -0.99653
+        ],
+        "kf": [
+          349.75077,
+          -0.78823
+        ],
+        "alt": 20.378,
+        "speed": 11.261,
+        "baro": 20.469,
+        "battery": 91.12,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 37.5,
+      "frame": "frames/00150.png",
+      "frame_time": 37.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 37.0,
+        "gps": [
+          349.62882,
+          -3.25316
+        ],
+        "navic": [
+          349.32532,
+          0.57057
+        ],
+        "fused": [
+          349.44971,
+          -0.99653
+        ],
+        "kf": [
+          349.75077,
+          -0.78823
+        ],
+        "alt": 20.378,
+        "speed": 11.261,
+        "baro": 20.469,
+        "battery": 91.12,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 37.75,
+      "frame": "frames/00151.png",
+      "frame_time": 37.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 37.0,
+        "gps": [
+          349.62882,
+          -3.25316
+        ],
+        "navic": [
+          349.32532,
+          0.57057
+        ],
+        "fused": [
+          349.44971,
+          -0.99653
+        ],
+        "kf": [
+          349.75077,
+          -0.78823
+        ],
+        "alt": 20.378,
+        "speed": 11.261,
+        "baro": 20.469,
+        "battery": 91.12,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 38.0,
+      "frame": "frames/00152.png",
+      "frame_time": 38.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 38.0,
+        "gps": [
+          357.80063,
+          -0.86215
+        ],
+        "navic": [
+          356.70176,
+          -1.47677
+        ],
+        "fused": [
+          357.15212,
+          -1.22488
+        ],
+        "kf": [
+          358.46081,
+          -1.07228
+        ],
+        "alt": 20.047,
+        "speed": 11.261,
+        "baro": 20.301,
+        "battery": 90.88,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 38.25,
+      "frame": "frames/00153.png",
+      "frame_time": 38.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 38.0,
+        "gps": [
+          357.80063,
+          -0.86215
+        ],
+        "navic": [
+          356.70176,
+          -1.47677
+        ],
+        "fused": [
+          357.15212,
+          -1.22488
+        ],
+        "kf": [
+          358.46081,
+          -1.07228
+        ],
+        "alt": 20.047,
+        "speed": 11.261,
+        "baro": 20.301,
+        "battery": 90.88,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 38.5,
+      "frame": "frames/00154.png",
+      "frame_time": 38.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 38.0,
+        "gps": [
+          357.80063,
+          -0.86215
+        ],
+        "navic": [
+          356.70176,
+          -1.47677
+        ],
+        "fused": [
+          357.15212,
+          -1.22488
+        ],
+        "kf": [
+          358.46081,
+          -1.07228
+        ],
+        "alt": 20.047,
+        "speed": 11.261,
+        "baro": 20.301,
+        "battery": 90.88,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 38.75,
+      "frame": "frames/00155.png",
+      "frame_time": 38.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 38.0,
+        "gps": [
+          357.80063,
+          -0.86215
+        ],
+        "navic": [
+          356.70176,
+          -1.47677
+        ],
+        "fused": [
+          357.15212,
+          -1.22488
+        ],
+        "kf": [
+          358.46081,
+          -1.07228
+        ],
+        "alt": 20.047,
+        "speed": 11.261,
+        "baro": 20.301,
+        "battery": 90.88,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 39.0,
+      "frame": "frames/00156.png",
+      "frame_time": 39.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 39.0,
+        "gps": [
+          369.43437,
+          -1.96244
+        ],
+        "navic": [
+          366.2534,
+          -0.40666
+        ],
+        "fused": [
+          367.55708,
+          -1.04427
+        ],
+        "kf": [
+          367.82304,
+          -1.09403
+        ],
+        "alt": 19.841,
+        "speed": 11.261,
+        "baro": 19.868,
+        "battery": 90.64,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 39.25,
+      "frame": "frames/00157.png",
+      "frame_time": 39.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 39.0,
+        "gps": [
+          369.43437,
+          -1.96244
+        ],
+        "navic": [
+          366.2534,
+          -0.40666
+        ],
+        "fused": [
+          367.55708,
+          -1.04427
+        ],
+        "kf": [
+          367.82304,
+          -1.09403
+        ],
+        "alt": 19.841,
+        "speed": 11.261,
+        "baro": 19.868,
+        "battery": 90.64,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 39.5,
+      "frame": "frames/00158.png",
+      "frame_time": 39.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 39.0,
+        "gps": [
+          369.43437,
+          -1.96244
+        ],
+        "navic": [
+          366.2534,
+          -0.40666
+        ],
+        "fused": [
+          367.55708,
+          -1.04427
+        ],
+        "kf": [
+          367.82304,
+          -1.09403
+        ],
+        "alt": 19.841,
+        "speed": 11.261,
+        "baro": 19.868,
+        "battery": 90.64,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 39.75,
+      "frame": "frames/00159.png",
+      "frame_time": 39.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 39.0,
+        "gps": [
+          369.43437,
+          -1.96244
+        ],
+        "navic": [
+          366.2534,
+          -0.40666
+        ],
+        "fused": [
+          367.55708,
+          -1.04427
+        ],
+        "kf": [
+          367.82304,
+          -1.09403
+        ],
+        "alt": 19.841,
+        "speed": 11.261,
+        "baro": 19.868,
+        "battery": 90.64,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 40.0,
+      "frame": "frames/00160.png",
+      "frame_time": 40.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 39.0,
+        "gps": [
+          369.43437,
+          -1.96244
+        ],
+        "navic": [
+          366.2534,
+          -0.40666
+        ],
+        "fused": [
+          367.55708,
+          -1.04427
+        ],
+        "kf": [
+          367.82304,
+          -1.09403
+        ],
+        "alt": 19.841,
+        "speed": 11.261,
+        "baro": 19.868,
+        "battery": 90.64,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 40.25,
+      "frame": "frames/00161.png",
+      "frame_time": 40.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 39.0,
+        "gps": [
+          369.43437,
+          -1.96244
+        ],
+        "navic": [
+          366.2534,
+          -0.40666
+        ],
+        "fused": [
+          367.55708,
+          -1.04427
+        ],
+        "kf": [
+          367.82304,
+          -1.09403
+        ],
+        "alt": 19.841,
+        "speed": 11.261,
+        "baro": 19.868,
+        "battery": 90.64,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 40.5,
+      "frame": "frames/00162.png",
+      "frame_time": 40.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 39.0,
+        "gps": [
+          369.43437,
+          -1.96244
+        ],
+        "navic": [
+          366.2534,
+          -0.40666
+        ],
+        "fused": [
+          367.55708,
+          -1.04427
+        ],
+        "kf": [
+          367.82304,
+          -1.09403
+        ],
+        "alt": 19.841,
+        "speed": 11.261,
+        "baro": 19.868,
+        "battery": 90.64,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 40.75,
+      "frame": "frames/00163.png",
+      "frame_time": 40.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 39.0,
+        "gps": [
+          369.43437,
+          -1.96244
+        ],
+        "navic": [
+          366.2534,
+          -0.40666
+        ],
+        "fused": [
+          367.55708,
+          -1.04427
+        ],
+        "kf": [
+          367.82304,
+          -1.09403
+        ],
+        "alt": 19.841,
+        "speed": 11.261,
+        "baro": 19.868,
+        "battery": 90.64,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 41.0,
+      "frame": "frames/00164.png",
+      "frame_time": 41.0,
+      "camera_ok": true,
+      "telemetry_ok": false,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 39.0,
+        "gps": [
+          369.43437,
+          -1.96244
+        ],
+        "navic": [
+          366.2534,
+          -0.40666
+        ],
+        "fused": [
+          367.55708,
+          -1.04427
+        ],
+        "kf": [
+          367.82304,
+          -1.09403
+        ],
+        "alt": 19.841,
+        "speed": 11.261,
+        "baro": 19.868,
+        "battery": 90.64,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 41.25,
+      "frame": "frames/00165.png",
+      "frame_time": 41.25,
+      "camera_ok": true,
+      "telemetry_ok": false,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 39.0,
+        "gps": [
+          369.43437,
+          -1.96244
+        ],
+        "navic": [
+          366.2534,
+          -0.40666
+        ],
+        "fused": [
+          367.55708,
+          -1.04427
+        ],
+        "kf": [
+          367.82304,
+          -1.09403
+        ],
+        "alt": 19.841,
+        "speed": 11.261,
+        "baro": 19.868,
+        "battery": 90.64,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 41.5,
+      "frame": "frames/00166.png",
+      "frame_time": 41.5,
+      "camera_ok": true,
+      "telemetry_ok": false,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 39.0,
+        "gps": [
+          369.43437,
+          -1.96244
+        ],
+        "navic": [
+          366.2534,
+          -0.40666
+        ],
+        "fused": [
+          367.55708,
+          -1.04427
+        ],
+        "kf": [
+          367.82304,
+          -1.09403
+        ],
+        "alt": 19.841,
+        "speed": 11.261,
+        "baro": 19.868,
+        "battery": 90.64,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 41.75,
+      "frame": "frames/00167.png",
+      "frame_time": 41.75,
+      "camera_ok": true,
+      "telemetry_ok": false,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 39.0,
+        "gps": [
+          369.43437,
+          -1.96244
+        ],
+        "navic": [
+          366.2534,
+          -0.40666
+        ],
+        "fused": [
+          367.55708,
+          -1.04427
+        ],
+        "kf": [
+          367.82304,
+          -1.09403
+        ],
+        "alt": 19.841,
+        "speed": 11.261,
+        "baro": 19.868,
+        "battery": 90.64,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 42.0,
+      "frame": "frames/00168.png",
+      "frame_time": 42.0,
+      "camera_ok": true,
+      "telemetry_ok": false,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 39.0,
+        "gps": [
+          369.43437,
+          -1.96244
+        ],
+        "navic": [
+          366.2534,
+          -0.40666
+        ],
+        "fused": [
+          367.55708,
+          -1.04427
+        ],
+        "kf": [
+          367.82304,
+          -1.09403
+        ],
+        "alt": 19.841,
+        "speed": 11.261,
+        "baro": 19.868,
+        "battery": 90.64,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 42.25,
+      "frame": "frames/00169.png",
+      "frame_time": 42.25,
+      "camera_ok": true,
+      "telemetry_ok": false,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 39.0,
+        "gps": [
+          369.43437,
+          -1.96244
+        ],
+        "navic": [
+          366.2534,
+          -0.40666
+        ],
+        "fused": [
+          367.55708,
+          -1.04427
+        ],
+        "kf": [
+          367.82304,
+          -1.09403
+        ],
+        "alt": 19.841,
+        "speed": 11.261,
+        "baro": 19.868,
+        "battery": 90.64,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 42.5,
+      "frame": "frames/00170.png",
+      "frame_time": 42.5,
+      "camera_ok": true,
+      "telemetry_ok": false,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 39.0,
+        "gps": [
+          369.43437,
+          -1.96244
+        ],
+        "navic": [
+          366.2534,
+          -0.40666
+        ],
+        "fused": [
+          367.55708,
+          -1.04427
+        ],
+        "kf": [
+          367.82304,
+          -1.09403
+        ],
+        "alt": 19.841,
+        "speed": 11.261,
+        "baro": 19.868,
+        "battery": 90.64,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 42.75,
+      "frame": "frames/00171.png",
+      "frame_time": 42.75,
+      "camera_ok": true,
+      "telemetry_ok": false,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 39.0,
+        "gps": [
+          369.43437,
+          -1.96244
+        ],
+        "navic": [
+          366.2534,
+          -0.40666
+        ],
+        "fused": [
+          367.55708,
+          -1.04427
+        ],
+        "kf": [
+          367.82304,
+          -1.09403
+        ],
+        "alt": 19.841,
+        "speed": 11.261,
+        "baro": 19.868,
+        "battery": 90.64,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 43.0,
+      "frame": "frames/00172.png",
+      "frame_time": 43.0,
+      "camera_ok": true,
+      "telemetry_ok": false,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 39.0,
+        "gps": [
+          369.43437,
+          -1.96244
+        ],
+        "navic": [
+          366.2534,
+          -0.40666
+        ],
+        "fused": [
+          367.55708,
+          -1.04427
+        ],
+        "kf": [
+          367.82304,
+          -1.09403
+        ],
+        "alt": 19.841,
+        "speed": 11.261,
+        "baro": 19.868,
+        "battery": 90.64,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 43.25,
+      "frame": "frames/00173.png",
+      "frame_time": 43.25,
+      "camera_ok": true,
+      "telemetry_ok": false,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 39.0,
+        "gps": [
+          369.43437,
+          -1.96244
+        ],
+        "navic": [
+          366.2534,
+          -0.40666
+        ],
+        "fused": [
+          367.55708,
+          -1.04427
+        ],
+        "kf": [
+          367.82304,
+          -1.09403
+        ],
+        "alt": 19.841,
+        "speed": 11.261,
+        "baro": 19.868,
+        "battery": 90.64,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 43.5,
+      "frame": "frames/00174.png",
+      "frame_time": 43.5,
+      "camera_ok": true,
+      "telemetry_ok": false,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 39.0,
+        "gps": [
+          369.43437,
+          -1.96244
+        ],
+        "navic": [
+          366.2534,
+          -0.40666
+        ],
+        "fused": [
+          367.55708,
+          -1.04427
+        ],
+        "kf": [
+          367.82304,
+          -1.09403
+        ],
+        "alt": 19.841,
+        "speed": 11.261,
+        "baro": 19.868,
+        "battery": 90.64,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 43.75,
+      "frame": "frames/00175.png",
+      "frame_time": 43.75,
+      "camera_ok": true,
+      "telemetry_ok": false,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 39.0,
+        "gps": [
+          369.43437,
+          -1.96244
+        ],
+        "navic": [
+          366.2534,
+          -0.40666
+        ],
+        "fused": [
+          367.55708,
+          -1.04427
+        ],
+        "kf": [
+          367.82304,
+          -1.09403
+        ],
+        "alt": 19.841,
+        "speed": 11.261,
+        "baro": 19.868,
+        "battery": 90.64,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 44.0,
+      "frame": "frames/00176.png",
+      "frame_time": 44.0,
+      "camera_ok": true,
+      "telemetry_ok": false,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 39.0,
+        "gps": [
+          369.43437,
+          -1.96244
+        ],
+        "navic": [
+          366.2534,
+          -0.40666
+        ],
+        "fused": [
+          367.55708,
+          -1.04427
+        ],
+        "kf": [
+          367.82304,
+          -1.09403
+        ],
+        "alt": 19.841,
+        "speed": 11.261,
+        "baro": 19.868,
+        "battery": 90.64,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 44.25,
+      "frame": "frames/00177.png",
+      "frame_time": 44.25,
+      "camera_ok": true,
+      "telemetry_ok": false,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 39.0,
+        "gps": [
+          369.43437,
+          -1.96244
+        ],
+        "navic": [
+          366.2534,
+          -0.40666
+        ],
+        "fused": [
+          367.55708,
+          -1.04427
+        ],
+        "kf": [
+          367.82304,
+          -1.09403
+        ],
+        "alt": 19.841,
+        "speed": 11.261,
+        "baro": 19.868,
+        "battery": 90.64,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 44.5,
+      "frame": "frames/00178.png",
+      "frame_time": 44.5,
+      "camera_ok": true,
+      "telemetry_ok": false,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 39.0,
+        "gps": [
+          369.43437,
+          -1.96244
+        ],
+        "navic": [
+          366.2534,
+          -0.40666
+        ],
+        "fused": [
+          367.55708,
+          -1.04427
+        ],
+        "kf": [
+          367.82304,
+          -1.09403
+        ],
+        "alt": 19.841,
+        "speed": 11.261,
+        "baro": 19.868,
+        "battery": 90.64,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 44.75,
+      "frame": "frames/00179.png",
+      "frame_time": 44.75,
+      "camera_ok": true,
+      "telemetry_ok": false,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 39.0,
+        "gps": [
+          369.43437,
+          -1.96244
+        ],
+        "navic": [
+          366.2534,
+          -0.40666
+        ],
+        "fused": [
+          367.55708,
+          -1.04427
+        ],
+        "kf": [
+          367.82304,
+          -1.09403
+        ],
+        "alt": 19.841,
+        "speed": 11.261,
+        "baro": 19.868,
+        "battery": 90.64,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 45.0,
+      "frame": "frames/00180.png",
+      "frame_time": 45.0,
+      "camera_ok": true,
+      "telemetry_ok": false,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 39.0,
+        "gps": [
+          369.43437,
+          -1.96244
+        ],
+        "navic": [
+          366.2534,
+          -0.40666
+        ],
+        "fused": [
+          367.55708,
+          -1.04427
+        ],
+        "kf": [
+          367.82304,
+          -1.09403
+        ],
+        "alt": 19.841,
+        "speed": 11.261,
+        "baro": 19.868,
+        "battery": 90.64,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 45.25,
+      "frame": "frames/00181.png",
+      "frame_time": 45.25,
+      "camera_ok": true,
+      "telemetry_ok": false,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 39.0,
+        "gps": [
+          369.43437,
+          -1.96244
+        ],
+        "navic": [
+          366.2534,
+          -0.40666
+        ],
+        "fused": [
+          367.55708,
+          -1.04427
+        ],
+        "kf": [
+          367.82304,
+          -1.09403
+        ],
+        "alt": 19.841,
+        "speed": 11.261,
+        "baro": 19.868,
+        "battery": 90.64,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 45.5,
+      "frame": "frames/00182.png",
+      "frame_time": 45.5,
+      "camera_ok": true,
+      "telemetry_ok": false,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 39.0,
+        "gps": [
+          369.43437,
+          -1.96244
+        ],
+        "navic": [
+          366.2534,
+          -0.40666
+        ],
+        "fused": [
+          367.55708,
+          -1.04427
+        ],
+        "kf": [
+          367.82304,
+          -1.09403
+        ],
+        "alt": 19.841,
+        "speed": 11.261,
+        "baro": 19.868,
+        "battery": 90.64,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 45.75,
+      "frame": "frames/00183.png",
+      "frame_time": 45.75,
+      "camera_ok": true,
+      "telemetry_ok": false,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 39.0,
+        "gps": [
+          369.43437,
+          -1.96244
+        ],
+        "navic": [
+          366.2534,
+          -0.40666
+        ],
+        "fused": [
+          367.55708,
+          -1.04427
+        ],
+        "kf": [
+          367.82304,
+          -1.09403
+        ],
+        "alt": 19.841,
+        "speed": 11.261,
+        "baro": 19.868,
+        "battery": 90.64,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 46.0,
+      "frame": "frames/00184.png",
+      "frame_time": 46.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 46.0,
+        "gps": [
+          447.81987,
+          -0.28279
+        ],
+        "navic": [
+          446.05613,
+          -3.66761
+        ],
+        "fused": [
+          446.77897,
+          -2.28039
+        ],
+        "kf": [
+          446.74717,
+          -2.27848
+        ],
+        "alt": 20.319,
+        "speed": 11.261,
+        "baro": 19.678,
+        "battery": 88.96,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 46.25,
+      "frame": "frames/00185.png",
+      "frame_time": 46.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 46.0,
+        "gps": [
+          447.81987,
+          -0.28279
+        ],
+        "navic": [
+          446.05613,
+          -3.66761
+        ],
+        "fused": [
+          446.77897,
+          -2.28039
+        ],
+        "kf": [
+          446.74717,
+          -2.27848
+        ],
+        "alt": 20.319,
+        "speed": 11.261,
+        "baro": 19.678,
+        "battery": 88.96,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 46.5,
+      "frame": "frames/00186.png",
+      "frame_time": 46.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 46.0,
+        "gps": [
+          447.81987,
+          -0.28279
+        ],
+        "navic": [
+          446.05613,
+          -3.66761
+        ],
+        "fused": [
+          446.77897,
+          -2.28039
+        ],
+        "kf": [
+          446.74717,
+          -2.27848
+        ],
+        "alt": 20.319,
+        "speed": 11.261,
+        "baro": 19.678,
+        "battery": 88.96,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 46.75,
+      "frame": "frames/00187.png",
+      "frame_time": 46.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 46.0,
+        "gps": [
+          447.81987,
+          -0.28279
+        ],
+        "navic": [
+          446.05613,
+          -3.66761
+        ],
+        "fused": [
+          446.77897,
+          -2.28039
+        ],
+        "kf": [
+          446.74717,
+          -2.27848
+        ],
+        "alt": 20.319,
+        "speed": 11.261,
+        "baro": 19.678,
+        "battery": 88.96,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 47.0,
+      "frame": "frames/00188.png",
+      "frame_time": 47.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 47.0,
+        "gps": [
+          458.42135,
+          5.51074
+        ],
+        "navic": [
+          468.97438,
+          -2.92892
+        ],
+        "fused": [
+          464.64937,
+          0.52996
+        ],
+        "kf": [
+          463.21172,
+          -0.32338
+        ],
+        "alt": 19.945,
+        "speed": 11.261,
+        "baro": 20.085,
+        "battery": 88.72,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 47.25,
+      "frame": "frames/00189.png",
+      "frame_time": 47.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 47.0,
+        "gps": [
+          458.42135,
+          5.51074
+        ],
+        "navic": [
+          468.97438,
+          -2.92892
+        ],
+        "fused": [
+          464.64937,
+          0.52996
+        ],
+        "kf": [
+          463.21172,
+          -0.32338
+        ],
+        "alt": 19.945,
+        "speed": 11.261,
+        "baro": 20.085,
+        "battery": 88.72,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 47.5,
+      "frame": "frames/00190.png",
+      "frame_time": 47.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 47.0,
+        "gps": [
+          458.42135,
+          5.51074
+        ],
+        "navic": [
+          468.97438,
+          -2.92892
+        ],
+        "fused": [
+          464.64937,
+          0.52996
+        ],
+        "kf": [
+          463.21172,
+          -0.32338
+        ],
+        "alt": 19.945,
+        "speed": 11.261,
+        "baro": 20.085,
+        "battery": 88.72,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 47.75,
+      "frame": "frames/00191.png",
+      "frame_time": 47.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 47.0,
+        "gps": [
+          458.42135,
+          5.51074
+        ],
+        "navic": [
+          468.97438,
+          -2.92892
+        ],
+        "fused": [
+          464.64937,
+          0.52996
+        ],
+        "kf": [
+          463.21172,
+          -0.32338
+        ],
+        "alt": 19.945,
+        "speed": 11.261,
+        "baro": 20.085,
+        "battery": 88.72,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 48.0,
+      "frame": "frames/00192.png",
+      "frame_time": 48.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 48.0,
+        "gps": [
+          478.15907,
+          -2.96057
+        ],
+        "navic": [
+          472.35978,
+          1.94334
+        ],
+        "fused": [
+          474.73654,
+          -0.06646
+        ],
+        "kf": [
+          475.67273,
+          0.14078
+        ],
+        "alt": 20.065,
+        "speed": 11.261,
+        "baro": 19.906,
+        "battery": 88.48,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 48.25,
+      "frame": "frames/00193.png",
+      "frame_time": 48.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 48.0,
+        "gps": [
+          478.15907,
+          -2.96057
+        ],
+        "navic": [
+          472.35978,
+          1.94334
+        ],
+        "fused": [
+          474.73654,
+          -0.06646
+        ],
+        "kf": [
+          475.67273,
+          0.14078
+        ],
+        "alt": 20.065,
+        "speed": 11.261,
+        "baro": 19.906,
+        "battery": 88.48,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 48.5,
+      "frame": "frames/00194.png",
+      "frame_time": 48.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 48.0,
+        "gps": [
+          478.15907,
+          -2.96057
+        ],
+        "navic": [
+          472.35978,
+          1.94334
+        ],
+        "fused": [
+          474.73654,
+          -0.06646
+        ],
+        "kf": [
+          475.67273,
+          0.14078
+        ],
+        "alt": 20.065,
+        "speed": 11.261,
+        "baro": 19.906,
+        "battery": 88.48,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 48.75,
+      "frame": "frames/00195.png",
+      "frame_time": 48.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 48.0,
+        "gps": [
+          478.15907,
+          -2.96057
+        ],
+        "navic": [
+          472.35978,
+          1.94334
+        ],
+        "fused": [
+          474.73654,
+          -0.06646
+        ],
+        "kf": [
+          475.67273,
+          0.14078
+        ],
+        "alt": 20.065,
+        "speed": 11.261,
+        "baro": 19.906,
+        "battery": 88.48,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 49.0,
+      "frame": "frames/00196.png",
+      "frame_time": 49.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 49.0,
+        "gps": [
+          483.83277,
+          -4.12469
+        ],
+        "navic": [
+          483.6388,
+          -0.66597
+        ],
+        "fused": [
+          483.7183,
+          -2.08348
+        ],
+        "kf": [
+          485.26191,
+          -1.24766
+        ],
+        "alt": 20.035,
+        "speed": 11.261,
+        "baro": 19.861,
+        "battery": 88.24,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 49.25,
+      "frame": "frames/00197.png",
+      "frame_time": 49.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 49.0,
+        "gps": [
+          483.83277,
+          -4.12469
+        ],
+        "navic": [
+          483.6388,
+          -0.66597
+        ],
+        "fused": [
+          483.7183,
+          -2.08348
+        ],
+        "kf": [
+          485.26191,
+          -1.24766
+        ],
+        "alt": 20.035,
+        "speed": 11.261,
+        "baro": 19.861,
+        "battery": 88.24,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 49.5,
+      "frame": "frames/00198.png",
+      "frame_time": 49.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 49.0,
+        "gps": [
+          483.83277,
+          -4.12469
+        ],
+        "navic": [
+          483.6388,
+          -0.66597
+        ],
+        "fused": [
+          483.7183,
+          -2.08348
+        ],
+        "kf": [
+          485.26191,
+          -1.24766
+        ],
+        "alt": 20.035,
+        "speed": 11.261,
+        "baro": 19.861,
+        "battery": 88.24,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 49.75,
+      "frame": "frames/00199.png",
+      "frame_time": 49.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 49.0,
+        "gps": [
+          483.83277,
+          -4.12469
+        ],
+        "navic": [
+          483.6388,
+          -0.66597
+        ],
+        "fused": [
+          483.7183,
+          -2.08348
+        ],
+        "kf": [
+          485.26191,
+          -1.24766
+        ],
+        "alt": 20.035,
+        "speed": 11.261,
+        "baro": 19.861,
+        "battery": 88.24,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 50.0,
+      "frame": "frames/00200.png",
+      "frame_time": 50.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 50.0,
+        "gps": [
+          496.91011,
+          3.03815
+        ],
+        "navic": [
+          495.88407,
+          0.87939
+        ],
+        "fused": [
+          496.30458,
+          1.76413
+        ],
+        "kf": [
+          496.34026,
+          0.70689
+        ],
+        "alt": 20.008,
+        "speed": 11.261,
+        "baro": 28.0,
+        "battery": 88.0,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 50.25,
+      "frame": "frames/00201.png",
+      "frame_time": 50.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 50.0,
+        "gps": [
+          496.91011,
+          3.03815
+        ],
+        "navic": [
+          495.88407,
+          0.87939
+        ],
+        "fused": [
+          496.30458,
+          1.76413
+        ],
+        "kf": [
+          496.34026,
+          0.70689
+        ],
+        "alt": 20.008,
+        "speed": 11.261,
+        "baro": 28.0,
+        "battery": 88.0,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 50.5,
+      "frame": "frames/00202.png",
+      "frame_time": 50.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 50.0,
+        "gps": [
+          496.91011,
+          3.03815
+        ],
+        "navic": [
+          495.88407,
+          0.87939
+        ],
+        "fused": [
+          496.30458,
+          1.76413
+        ],
+        "kf": [
+          496.34026,
+          0.70689
+        ],
+        "alt": 20.008,
+        "speed": 11.261,
+        "baro": 28.0,
+        "battery": 88.0,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 50.75,
+      "frame": "frames/00203.png",
+      "frame_time": 50.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 50.0,
+        "gps": [
+          496.91011,
+          3.03815
+        ],
+        "navic": [
+          495.88407,
+          0.87939
+        ],
+        "fused": [
+          496.30458,
+          1.76413
+        ],
+        "kf": [
+          496.34026,
+          0.70689
+        ],
+        "alt": 20.008,
+        "speed": 11.261,
+        "baro": 28.0,
+        "battery": 88.0,
+        "phase": "cruise"
+      }
+    },
+    {
+      "t": 51.0,
+      "frame": "frames/00204.png",
+      "frame_time": 51.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 51.0,
+        "gps": [
+          497.83533,
+          0.94948
+        ],
+        "navic": [
+          499.75678,
+          5.23292
+        ],
+        "fused": [
+          498.9693,
+          3.47741
+        ],
+        "kf": [
+          501.52948,
+          2.91457
+        ],
+        "alt": 18.986,
+        "speed": 0.0,
+        "baro": 26.846,
+        "battery": 87.76,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 51.25,
+      "frame": "frames/00205.png",
+      "frame_time": 51.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 51.0,
+        "gps": [
+          497.83533,
+          0.94948
+        ],
+        "navic": [
+          499.75678,
+          5.23292
+        ],
+        "fused": [
+          498.9693,
+          3.47741
+        ],
+        "kf": [
+          501.52948,
+          2.91457
+        ],
+        "alt": 18.986,
+        "speed": 0.0,
+        "baro": 26.846,
+        "battery": 87.76,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 51.5,
+      "frame": "frames/00206.png",
+      "frame_time": 51.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 51.0,
+        "gps": [
+          497.83533,
+          0.94948
+        ],
+        "navic": [
+          499.75678,
+          5.23292
+        ],
+        "fused": [
+          498.9693,
+          3.47741
+        ],
+        "kf": [
+          501.52948,
+          2.91457
+        ],
+        "alt": 18.986,
+        "speed": 0.0,
+        "baro": 26.846,
+        "battery": 87.76,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 51.75,
+      "frame": "frames/00207.png",
+      "frame_time": 51.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 51.0,
+        "gps": [
+          497.83533,
+          0.94948
+        ],
+        "navic": [
+          499.75678,
+          5.23292
+        ],
+        "fused": [
+          498.9693,
+          3.47741
+        ],
+        "kf": [
+          501.52948,
+          2.91457
+        ],
+        "alt": 18.986,
+        "speed": 0.0,
+        "baro": 26.846,
+        "battery": 87.76,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 52.0,
+      "frame": "frames/00208.png",
+      "frame_time": 52.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 52.0,
+        "gps": [
+          497.71083,
+          -3.33723
+        ],
+        "navic": [
+          502.97786,
+          0.65687
+        ],
+        "fused": [
+          500.81924,
+          -0.98006
+        ],
+        "kf": [
+          503.35671,
+          0.69991
+        ],
+        "alt": 16.739,
+        "speed": 0.0,
+        "baro": 24.231,
+        "battery": 87.52,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 52.25,
+      "frame": "frames/00209.png",
+      "frame_time": 52.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 52.0,
+        "gps": [
+          497.71083,
+          -3.33723
+        ],
+        "navic": [
+          502.97786,
+          0.65687
+        ],
+        "fused": [
+          500.81924,
+          -0.98006
+        ],
+        "kf": [
+          503.35671,
+          0.69991
+        ],
+        "alt": 16.739,
+        "speed": 0.0,
+        "baro": 24.231,
+        "battery": 87.52,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 52.5,
+      "frame": "frames/00210.png",
+      "frame_time": 52.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 52.0,
+        "gps": [
+          497.71083,
+          -3.33723
+        ],
+        "navic": [
+          502.97786,
+          0.65687
+        ],
+        "fused": [
+          500.81924,
+          -0.98006
+        ],
+        "kf": [
+          503.35671,
+          0.69991
+        ],
+        "alt": 16.739,
+        "speed": 0.0,
+        "baro": 24.231,
+        "battery": 87.52,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 52.75,
+      "frame": "frames/00211.png",
+      "frame_time": 52.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 52.0,
+        "gps": [
+          497.71083,
+          -3.33723
+        ],
+        "navic": [
+          502.97786,
+          0.65687
+        ],
+        "fused": [
+          500.81924,
+          -0.98006
+        ],
+        "kf": [
+          503.35671,
+          0.69991
+        ],
+        "alt": 16.739,
+        "speed": 0.0,
+        "baro": 24.231,
+        "battery": 87.52,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 53.0,
+      "frame": "frames/00212.png",
+      "frame_time": 53.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 53.0,
+        "gps": [
+          502.78232,
+          1.36326
+        ],
+        "navic": [
+          497.22392,
+          -1.17881
+        ],
+        "fused": [
+          499.50195,
+          -0.13698
+        ],
+        "kf": [
+          501.96299,
+          -0.06213
+        ],
+        "alt": 14.623,
+        "speed": 0.0,
+        "baro": 22.596,
+        "battery": 87.28,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 53.25,
+      "frame": "frames/00213.png",
+      "frame_time": 53.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 53.0,
+        "gps": [
+          502.78232,
+          1.36326
+        ],
+        "navic": [
+          497.22392,
+          -1.17881
+        ],
+        "fused": [
+          499.50195,
+          -0.13698
+        ],
+        "kf": [
+          501.96299,
+          -0.06213
+        ],
+        "alt": 14.623,
+        "speed": 0.0,
+        "baro": 22.596,
+        "battery": 87.28,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 53.5,
+      "frame": "frames/00214.png",
+      "frame_time": 53.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 53.0,
+        "gps": [
+          502.78232,
+          1.36326
+        ],
+        "navic": [
+          497.22392,
+          -1.17881
+        ],
+        "fused": [
+          499.50195,
+          -0.13698
+        ],
+        "kf": [
+          501.96299,
+          -0.06213
+        ],
+        "alt": 14.623,
+        "speed": 0.0,
+        "baro": 22.596,
+        "battery": 87.28,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 53.75,
+      "frame": "frames/00215.png",
+      "frame_time": 53.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 53.0,
+        "gps": [
+          502.78232,
+          1.36326
+        ],
+        "navic": [
+          497.22392,
+          -1.17881
+        ],
+        "fused": [
+          499.50195,
+          -0.13698
+        ],
+        "kf": [
+          501.96299,
+          -0.06213
+        ],
+        "alt": 14.623,
+        "speed": 0.0,
+        "baro": 22.596,
+        "battery": 87.28,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 54.0,
+      "frame": "frames/00216.png",
+      "frame_time": 54.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 54.0,
+        "gps": [
+          499.12349,
+          -0.31046
+        ],
+        "navic": [
+          499.37006,
+          0.38141
+        ],
+        "fused": [
+          499.26901,
+          0.09786
+        ],
+        "kf": [
+          500.38211,
+          -0.15914
+        ],
+        "alt": 12.721,
+        "speed": 0.0,
+        "baro": 11.858,
+        "battery": 87.04,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 54.25,
+      "frame": "frames/00217.png",
+      "frame_time": 54.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 54.0,
+        "gps": [
+          499.12349,
+          -0.31046
+        ],
+        "navic": [
+          499.37006,
+          0.38141
+        ],
+        "fused": [
+          499.26901,
+          0.09786
+        ],
+        "kf": [
+          500.38211,
+          -0.15914
+        ],
+        "alt": 12.721,
+        "speed": 0.0,
+        "baro": 11.858,
+        "battery": 87.04,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 54.5,
+      "frame": "frames/00218.png",
+      "frame_time": 54.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 54.0,
+        "gps": [
+          499.12349,
+          -0.31046
+        ],
+        "navic": [
+          499.37006,
+          0.38141
+        ],
+        "fused": [
+          499.26901,
+          0.09786
+        ],
+        "kf": [
+          500.38211,
+          -0.15914
+        ],
+        "alt": 12.721,
+        "speed": 0.0,
+        "baro": 11.858,
+        "battery": 87.04,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 54.75,
+      "frame": "frames/00219.png",
+      "frame_time": 54.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 54.0,
+        "gps": [
+          499.12349,
+          -0.31046
+        ],
+        "navic": [
+          499.37006,
+          0.38141
+        ],
+        "fused": [
+          499.26901,
+          0.09786
+        ],
+        "kf": [
+          500.38211,
+          -0.15914
+        ],
+        "alt": 12.721,
+        "speed": 0.0,
+        "baro": 11.858,
+        "battery": 87.04,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 55.0,
+      "frame": "frames/00220.png",
+      "frame_time": 55.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 55.0,
+        "gps": [
+          499.28945,
+          0.52954
+        ],
+        "navic": [
+          500.73998,
+          -0.92979
+        ],
+        "fused": [
+          500.1455,
+          -0.3317
+        ],
+        "kf": [
+          500.06448,
+          -0.38402
+        ],
+        "alt": 10.153,
+        "speed": 0.0,
+        "baro": 10.499,
+        "battery": 86.8,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 55.25,
+      "frame": "frames/00221.png",
+      "frame_time": 55.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 55.0,
+        "gps": [
+          499.28945,
+          0.52954
+        ],
+        "navic": [
+          500.73998,
+          -0.92979
+        ],
+        "fused": [
+          500.1455,
+          -0.3317
+        ],
+        "kf": [
+          500.06448,
+          -0.38402
+        ],
+        "alt": 10.153,
+        "speed": 0.0,
+        "baro": 10.499,
+        "battery": 86.8,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 55.5,
+      "frame": "frames/00222.png",
+      "frame_time": 55.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 55.0,
+        "gps": [
+          499.28945,
+          0.52954
+        ],
+        "navic": [
+          500.73998,
+          -0.92979
+        ],
+        "fused": [
+          500.1455,
+          -0.3317
+        ],
+        "kf": [
+          500.06448,
+          -0.38402
+        ],
+        "alt": 10.153,
+        "speed": 0.0,
+        "baro": 10.499,
+        "battery": 86.8,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 55.75,
+      "frame": "frames/00223.png",
+      "frame_time": 55.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 55.0,
+        "gps": [
+          499.28945,
+          0.52954
+        ],
+        "navic": [
+          500.73998,
+          -0.92979
+        ],
+        "fused": [
+          500.1455,
+          -0.3317
+        ],
+        "kf": [
+          500.06448,
+          -0.38402
+        ],
+        "alt": 10.153,
+        "speed": 0.0,
+        "baro": 10.499,
+        "battery": 86.8,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 56.0,
+      "frame": "frames/00224.png",
+      "frame_time": 56.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 56.0,
+        "gps": [
+          505.18205,
+          -4.60158
+        ],
+        "navic": [
+          502.15957,
+          -0.82131
+        ],
+        "fused": [
+          503.39829,
+          -2.3706
+        ],
+        "kf": [
+          502.27003,
+          -1.853
+        ],
+        "alt": 8.324,
+        "speed": 0.0,
+        "baro": 8.07,
+        "battery": 86.56,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 56.25,
+      "frame": "frames/00225.png",
+      "frame_time": 56.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 56.0,
+        "gps": [
+          505.18205,
+          -4.60158
+        ],
+        "navic": [
+          502.15957,
+          -0.82131
+        ],
+        "fused": [
+          503.39829,
+          -2.3706
+        ],
+        "kf": [
+          502.27003,
+          -1.853
+        ],
+        "alt": 8.324,
+        "speed": 0.0,
+        "baro": 8.07,
+        "battery": 86.56,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 56.5,
+      "frame": "frames/00226.png",
+      "frame_time": 56.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 56.0,
+        "gps": [
+          505.18205,
+          -4.60158
+        ],
+        "navic": [
+          502.15957,
+          -0.82131
+        ],
+        "fused": [
+          503.39829,
+          -2.3706
+        ],
+        "kf": [
+          502.27003,
+          -1.853
+        ],
+        "alt": 8.324,
+        "speed": 0.0,
+        "baro": 8.07,
+        "battery": 86.56,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 56.75,
+      "frame": "frames/00227.png",
+      "frame_time": 56.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 56.0,
+        "gps": [
+          505.18205,
+          -4.60158
+        ],
+        "navic": [
+          502.15957,
+          -0.82131
+        ],
+        "fused": [
+          503.39829,
+          -2.3706
+        ],
+        "kf": [
+          502.27003,
+          -1.853
+        ],
+        "alt": 8.324,
+        "speed": 0.0,
+        "baro": 8.07,
+        "battery": 86.56,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 57.0,
+      "frame": "frames/00228.png",
+      "frame_time": 57.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 57.0,
+        "gps": [
+          498.99663,
+          3.90013
+        ],
+        "navic": [
+          501.45664,
+          4.33078
+        ],
+        "fused": [
+          500.44844,
+          4.15428
+        ],
+        "kf": [
+          501.33663,
+          2.04411
+        ],
+        "alt": 6.427,
+        "speed": 0.0,
+        "baro": 6.36,
+        "battery": 86.32,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 57.25,
+      "frame": "frames/00229.png",
+      "frame_time": 57.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 57.0,
+        "gps": [
+          498.99663,
+          3.90013
+        ],
+        "navic": [
+          501.45664,
+          4.33078
+        ],
+        "fused": [
+          500.44844,
+          4.15428
+        ],
+        "kf": [
+          501.33663,
+          2.04411
+        ],
+        "alt": 6.427,
+        "speed": 0.0,
+        "baro": 6.36,
+        "battery": 86.32,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 57.5,
+      "frame": "frames/00230.png",
+      "frame_time": 57.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 57.0,
+        "gps": [
+          498.99663,
+          3.90013
+        ],
+        "navic": [
+          501.45664,
+          4.33078
+        ],
+        "fused": [
+          500.44844,
+          4.15428
+        ],
+        "kf": [
+          501.33663,
+          2.04411
+        ],
+        "alt": 6.427,
+        "speed": 0.0,
+        "baro": 6.36,
+        "battery": 86.32,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 57.75,
+      "frame": "frames/00231.png",
+      "frame_time": 57.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 57.0,
+        "gps": [
+          498.99663,
+          3.90013
+        ],
+        "navic": [
+          501.45664,
+          4.33078
+        ],
+        "fused": [
+          500.44844,
+          4.15428
+        ],
+        "kf": [
+          501.33663,
+          2.04411
+        ],
+        "alt": 6.427,
+        "speed": 0.0,
+        "baro": 6.36,
+        "battery": 86.32,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 58.0,
+      "frame": "frames/00232.png",
+      "frame_time": 58.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 58.0,
+        "gps": [
+          505.2318,
+          1.31698
+        ],
+        "navic": [
+          502.06997,
+          -0.74143
+        ],
+        "fused": [
+          503.3658,
+          0.10218
+        ],
+        "kf": [
+          502.72942,
+          1.25127
+        ],
+        "alt": 4.177,
+        "speed": 0.0,
+        "baro": 3.992,
+        "battery": 86.08,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 58.25,
+      "frame": "frames/00233.png",
+      "frame_time": 58.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 58.0,
+        "gps": [
+          505.2318,
+          1.31698
+        ],
+        "navic": [
+          502.06997,
+          -0.74143
+        ],
+        "fused": [
+          503.3658,
+          0.10218
+        ],
+        "kf": [
+          502.72942,
+          1.25127
+        ],
+        "alt": 4.177,
+        "speed": 0.0,
+        "baro": 3.992,
+        "battery": 86.08,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 58.5,
+      "frame": "frames/00234.png",
+      "frame_time": 58.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 58.0,
+        "gps": [
+          505.2318,
+          1.31698
+        ],
+        "navic": [
+          502.06997,
+          -0.74143
+        ],
+        "fused": [
+          503.3658,
+          0.10218
+        ],
+        "kf": [
+          502.72942,
+          1.25127
+        ],
+        "alt": 4.177,
+        "speed": 0.0,
+        "baro": 3.992,
+        "battery": 86.08,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 58.75,
+      "frame": "frames/00235.png",
+      "frame_time": 58.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 58.0,
+        "gps": [
+          505.2318,
+          1.31698
+        ],
+        "navic": [
+          502.06997,
+          -0.74143
+        ],
+        "fused": [
+          503.3658,
+          0.10218
+        ],
+        "kf": [
+          502.72942,
+          1.25127
+        ],
+        "alt": 4.177,
+        "speed": 0.0,
+        "baro": 3.992,
+        "battery": 86.08,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 59.0,
+      "frame": "frames/00236.png",
+      "frame_time": 59.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 59.0,
+        "gps": [
+          502.96875,
+          -3.53491
+        ],
+        "navic": [
+          501.95588,
+          -0.47663
+        ],
+        "fused": [
+          502.37099,
+          -1.73002
+        ],
+        "kf": [
+          502.71459,
+          -0.7319
+        ],
+        "alt": 2.259,
+        "speed": 0.0,
+        "baro": 2.271,
+        "battery": 85.84,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 59.25,
+      "frame": "frames/00237.png",
+      "frame_time": 59.25,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 59.0,
+        "gps": [
+          502.96875,
+          -3.53491
+        ],
+        "navic": [
+          501.95588,
+          -0.47663
+        ],
+        "fused": [
+          502.37099,
+          -1.73002
+        ],
+        "kf": [
+          502.71459,
+          -0.7319
+        ],
+        "alt": 2.259,
+        "speed": 0.0,
+        "baro": 2.271,
+        "battery": 85.84,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 59.5,
+      "frame": "frames/00238.png",
+      "frame_time": 59.5,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 59.0,
+        "gps": [
+          502.96875,
+          -3.53491
+        ],
+        "navic": [
+          501.95588,
+          -0.47663
+        ],
+        "fused": [
+          502.37099,
+          -1.73002
+        ],
+        "kf": [
+          502.71459,
+          -0.7319
+        ],
+        "alt": 2.259,
+        "speed": 0.0,
+        "baro": 2.271,
+        "battery": 85.84,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 59.75,
+      "frame": "frames/00239.png",
+      "frame_time": 59.75,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 59.0,
+        "gps": [
+          502.96875,
+          -3.53491
+        ],
+        "navic": [
+          501.95588,
+          -0.47663
+        ],
+        "fused": [
+          502.37099,
+          -1.73002
+        ],
+        "kf": [
+          502.71459,
+          -0.7319
+        ],
+        "alt": 2.259,
+        "speed": 0.0,
+        "baro": 2.271,
+        "battery": 85.84,
+        "phase": "delivery"
+      }
+    },
+    {
+      "t": 60.0,
+      "frame": "frames/00240.png",
+      "frame_time": 60.0,
+      "camera_ok": true,
+      "telemetry_ok": true,
+      "area": "clear",
+      "baseline": "clear",
+      "box": null,
+      "score": 0.03635,
+      "telemetry": {
+        "time_s": 60.0,
+        "gps": [
+          505.46194,
+          2.19232
+        ],
+        "navic": [
+          496.0699,
+          -0.16738
+        ],
+        "fused": [
+          499.9191,
+          0.79971
+        ],
+        "kf": [
+          500.86076,
+          0.02843
+        ],
+        "alt": -0.176,
+        "speed": 0.0,
+        "baro": -0.13,
+        "battery": 85.6,
+        "phase": "delivery"
+      }
+    }
+  ],
+  "events": [
+    {
+      "time_s": 0.0,
+      "source": "avionics",
+      "kind": "altitude_agreement",
+      "detail": "consistent"
+    },
+    {
+      "time_s": 0.0,
+      "source": "navigation",
+      "kind": "gps",
+      "detail": "available"
+    },
+    {
+      "time_s": 0.0,
+      "source": "camera",
+      "kind": "camera_health",
+      "detail": "fresh"
+    },
+    {
+      "time_s": 0.0,
+      "source": "telemetry",
+      "kind": "telemetry_health",
+      "detail": "fresh"
+    },
+    {
+      "time_s": 0.0,
+      "source": "vision",
+      "kind": "area",
+      "detail": "clear"
+    },
+    {
+      "time_s": 12.0,
+      "source": "vision",
+      "kind": "area",
+      "detail": "blocked"
+    },
+    {
+      "time_s": 19.0,
+      "source": "vision",
+      "kind": "area",
+      "detail": "clear"
+    },
+    {
+      "time_s": 20.0,
+      "source": "navigation",
+      "kind": "gps",
+      "detail": "unavailable"
+    },
+    {
+      "time_s": 24.0,
+      "source": "security",
+      "kind": "login_burst",
+      "detail": "3 failed sign-ins for viewer"
+    },
+    {
+      "time_s": 27.75,
+      "source": "camera",
+      "kind": "camera_health",
+      "detail": "stale"
+    },
+    {
+      "time_s": 27.75,
+      "source": "vision",
+      "kind": "area",
+      "detail": "unknown"
+    },
+    {
+      "time_s": 30.0,
+      "source": "navigation",
+      "kind": "gps",
+      "detail": "available"
+    },
+    {
+      "time_s": 34.0,
+      "source": "camera",
+      "kind": "camera_health",
+      "detail": "fresh"
+    },
+    {
+      "time_s": 34.0,
+      "source": "vision",
+      "kind": "area",
+      "detail": "blocked"
+    },
+    {
+      "time_s": 35.0,
+      "source": "vision",
+      "kind": "area",
+      "detail": "clear"
+    },
+    {
+      "time_s": 41.0,
+      "source": "telemetry",
+      "kind": "telemetry_health",
+      "detail": "stale"
+    },
+    {
+      "time_s": 46.0,
+      "source": "telemetry",
+      "kind": "sequence_gap",
+      "detail": "6 reports missing"
+    },
+    {
+      "time_s": 46.0,
+      "source": "telemetry",
+      "kind": "telemetry_health",
+      "detail": "fresh"
+    },
+    {
+      "time_s": 50.0,
+      "source": "avionics",
+      "kind": "altitude_agreement",
+      "detail": "mismatch"
+    },
+    {
+      "time_s": 54.0,
+      "source": "avionics",
+      "kind": "altitude_agreement",
+      "detail": "consistent"
+    }
+  ]
+}

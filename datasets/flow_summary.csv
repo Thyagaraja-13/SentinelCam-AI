@@ -1,0 +1,7 @@
+time_s,duration_s,service,bytes
+0,1,camera,8200
+0,1,telemetry,160
+1,1,camera,8500
+1,1,telemetry,160
+2,1,camera,24400
+2,1,telemetry,160

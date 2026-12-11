@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sentinelcam-ai"
+version = "1.0.0"
+description = "Offline vision and telemetry replay for a synthetic medical UAV mission"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.24,<3", "Pillow>=10,<14"]
+
+[project.scripts]
+sentinelcam = "sentinelcam.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+sentinelcam = ["web/*.html", "web/*.css", "web/*.js", "defaults.json"]

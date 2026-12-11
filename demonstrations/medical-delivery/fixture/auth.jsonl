@@ -1,0 +1,6 @@
+{"id": 0, "time_s": 4, "user": "viewer", "result": "success"}
+{"id": 1, "time_s": 9, "user": "operator", "result": "failure"}
+{"id": 2, "time_s": 10, "user": "operator", "result": "success"}
+{"id": 3, "time_s": 22, "user": "viewer", "result": "failure"}
+{"id": 4, "time_s": 23, "user": "viewer", "result": "failure"}
+{"id": 5, "time_s": 24, "user": "viewer", "result": "failure"}

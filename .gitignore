@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+runs/
+.env
+*.key
+*.pcap
+*.pcapng
+*.ulg
+.matlab/
+slprj/
+*.slx
+.DS_Store

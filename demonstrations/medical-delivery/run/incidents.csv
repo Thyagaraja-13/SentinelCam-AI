@@ -1,0 +1,21 @@
+time_s,source,kind,detail
+0.0,avionics,altitude_agreement,consistent
+0.0,navigation,gps,available
+0.0,camera,camera_health,fresh
+0.0,telemetry,telemetry_health,fresh
+0.0,vision,area,clear
+12.0,vision,area,blocked
+19.0,vision,area,clear
+20.0,navigation,gps,unavailable
+24.0,security,login_burst,3 failed sign-ins for viewer
+27.75,camera,camera_health,stale
+27.75,vision,area,unknown
+30.0,navigation,gps,available
+34.0,camera,camera_health,fresh
+34.0,vision,area,blocked
+35.0,vision,area,clear
+41.0,telemetry,telemetry_health,stale
+46.0,telemetry,sequence_gap,6 reports missing
+46.0,telemetry,telemetry_health,fresh
+50.0,avionics,altitude_agreement,mismatch
+54.0,avionics,altitude_agreement,consistent

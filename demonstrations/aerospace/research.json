@@ -1,0 +1,38 @@
+{
+  "source": "synthetic",
+  "seed": 42,
+  "route": {
+    "astar": {
+      "found": true,
+      "length_m": 620
+    },
+    "rrt_grid": {
+      "found": true,
+      "length_m": 620
+    }
+  },
+  "imagery": {
+    "flood_ndwi": {
+      "tp": 2805,
+      "fp": 48,
+      "fn": 166,
+      "iou": 0.9291
+    },
+    "surface_dark_line": {
+      "tp": 342,
+      "fp": 4,
+      "fn": 7,
+      "iou": 0.9688
+    },
+    "runway_debris": {
+      "tp": 30,
+      "fp": 4,
+      "fn": 0,
+      "iou": 0.8824
+    }
+  },
+  "hmac_demo": {
+    "original_verified": true,
+    "changed_record_verified": false
+  }
+}

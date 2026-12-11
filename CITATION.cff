@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the version and scenario seed when using these synthetic results."
+title: "SentinelCam AI"
+version: 1.0.0
+type: software
+authors:
+  - name: "SentinelCam AI contributors"
+license: MIT

@@ -1,0 +1,65 @@
+{
+  "evaluated_ticks": 241,
+  "observed_frames": 213,
+  "telemetry_samples": 55,
+  "scheduled_telemetry": 61,
+  "train_samples": 80,
+  "baseline": {
+    "tp": 32,
+    "tn": 169,
+    "fp": 16,
+    "false_clear_ticks": 24,
+    "unknown_ticks": 0,
+    "precision": 0.66667,
+    "recall_all_blocked": 0.57143,
+    "f1_all_blocked": 0.61538,
+    "false_clear_rate": 0.42857,
+    "unknown_rate": 0.0,
+    "false_positive_rate_known_negatives": 0.08649
+  },
+  "model": {
+    "tp": 32,
+    "tn": 184,
+    "fp": 0,
+    "false_clear_ticks": 0,
+    "unknown_ticks": 25,
+    "precision": 1.0,
+    "recall_all_blocked": 0.57143,
+    "f1_all_blocked": 0.72727,
+    "false_clear_rate": 0.0,
+    "unknown_rate": 0.10373,
+    "false_positive_rate_known_negatives": 0.0
+  },
+  "navigation": {
+    "gps": {
+      "n": 45,
+      "scheduled": 61,
+      "availability": 0.7377,
+      "rmse_m": 3.8804,
+      "max_error_m": 6.9302
+    },
+    "navic": {
+      "n": 55,
+      "scheduled": 61,
+      "availability": 0.90164,
+      "rmse_m": 3.0721,
+      "max_error_m": 7.831
+    },
+    "fused": {
+      "n": 55,
+      "scheduled": 61,
+      "availability": 0.90164,
+      "rmse_m": 2.5157,
+      "max_error_m": 4.4684
+    },
+    "kf": {
+      "n": 55,
+      "scheduled": 61,
+      "availability": 0.90164,
+      "rmse_m": 2.1955,
+      "max_error_m": 4.3481
+    }
+  },
+  "vision_latency_ms_p50": 0.889,
+  "vision_latency_ms_p95": 1.63
+}
